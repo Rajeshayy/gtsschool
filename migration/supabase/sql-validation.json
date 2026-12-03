@@ -1,0 +1,26 @@
+{
+  "engine": "17.5",
+  "tables": [
+    {
+      "schemaname": "migration_review",
+      "empty_tables": 3
+    },
+    {
+      "schemaname": "transport",
+      "empty_tables": 51
+    },
+    {
+      "schemaname": "transport_credentials",
+      "empty_tables": 1
+    }
+  ],
+  "testGroups": [
+    "Missing or wrong identity, writable marker, non-TLS and reapply denied",
+    "Exact inventory, deny-by-default RLS, effective grants, default grants, and physical emptiness checked",
+    "Rolled-back synthetic checks for overlap, adjacent periods, role links, school isolation, legacy IDs, dated teacher attendance, and actual arrival"
+  ],
+  "uncoveredForeignKeys": 0,
+  "dataImported": false,
+  "localTestDdlUsesAuditOwnerAndOmitsWireTls": true,
+  "localNegativeRoleTestsUseSetRole": true
+}

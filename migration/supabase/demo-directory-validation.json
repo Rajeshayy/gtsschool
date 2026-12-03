@@ -1,0 +1,17 @@
+{
+  "sourceDryRunRowsChecked": 537,
+  "actualSourceRowsImported": 0,
+  "syntheticImport": {
+    "inserted": 2,
+    "reused": 2,
+    "conflictRolledBack": true
+  },
+  "directory": {
+    "sqlProjection": true,
+    "demoExcluded": true,
+    "crossSchoolDenied": true,
+    "rawTableDenied": true,
+    "parentFieldsAbsent": true
+  },
+  "hostedConnections": 0
+}

@@ -1,0 +1,21 @@
+# Import content verification report
+
+Target is loepvqirejlkgsewzzkx. No source records were imported.
+
+Changed files are demo-import.cjs, import-current-project.cjs, import-row-verification.cjs, verify-import-row-content.cjs, PHASE1-MAPPING.json and this report.
+
+The current-project runner continues to accept only its fixed project reference and the exact direct PostgreSQL hostname with certificate validation enabled. No hosted import command was run.
+
+Complete content verification reads the PostgreSQL catalog and reconstructs the expected row using the approved mapped values converted to the actual column types. It includes omitted nullable/default fields and stored generated columns. This compares IDs, foreign keys, source_classification, details.dataClassification, all details fields, dates, times and timestamps. Null, empty text, JSON null and missing JSON properties remain distinct. The SQL compares exact JSONB representations per field before accepting the canonical checksum. The exact SQL comparison prevents false acceptance from JavaScript decimal precision loss. Key order, equivalent numeric scales and equal timestamp instants are treated consistently.
+
+Canonical JSON serialization recursively sorts object keys, preserves array order and rejects undefined, nonfinite numbers and unsupported values. SHA-256 binds each row and the full plan to the source snapshot. The checksum format changed, so previous plan approvals cannot be reused. PHASE1-MAPPING.json records the new plan checksum.
+
+The ledger is verified against approved source paths, disposition, target table, original/composite ID and canonical row digest. Every loaded row is fetched and compared to the complete expected row. Unledgered identities always stop the transaction, including when their content matches exactly. Unique expression indexes are inspected to report the conflicting mapped fields if a different ID collides. Conflicts include table name, proposed record identity and field names, including nested JSON paths. Actual field values and credentials are excluded.
+
+The importer holds transactional locks on target and ledger tables to prevent another writer changing already-verified rows or ledger entries before commit. The transaction is rolled back on any row, ledger, constraint or identity conflict. Inserts are also read back and verified before their ledger entries are written.
+
+Isolated PostgreSQL tests used nine invented fixture rows and zero source rows. Nineteen modified-field and ledger cases passed, with each simulated edit executed in an outer transaction and rolled back. Tests covered original IDs, ordinary fields, JSON changes and removed keys, foreign keys, NULL versus empty string, source classification, nested demo classification, default fields, dates, actual arrival time, microsecond timestamp changes, numeric changes smaller than JavaScript floating-point resolution, and ledger identity/table/checksum/disposition tampering. Matching reruns reused every fixture row with zero additional inserts. Reordered JSON, equivalent numeric scales and equivalent timezone offsets passed. Identity conflicts rolled back the ledger and an earlier inserted fixture row. A distinct vehicle ID colliding with a normalized registration index was rejected with school_id and registration in the conflict report. The existing importer/directory regression checks also passed.
+
+Dry run retains 537 DEMO insert candidates, 203 quarantined exclusions and nine archive-only exclusions. One additional eligible settings entry is embedded in its parent row, so source eligibility totals 538 entries. Development credentials, conflicting assignments, private records and unresolved relationships remain excluded by the unchanged validator and mapping rules.
+
+Read-only hosted verification confirmed all 52 transport tables exist, RLS is enabled, all tables contain zero rows and both import run and source-row ledgers remain empty. Strict TLS verification passed. No schema, environment, source JSON, backups, application route or frontend changes were made. No source record was inserted in either local tests or Supabase. Explicit approval of the newly checksummed plan is required before import.

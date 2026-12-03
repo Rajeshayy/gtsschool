@@ -1,0 +1,1696 @@
+{
+  "projectRef": "loepvqirejlkgsewzzkx",
+  "configured": {
+    "authMode": "local",
+    "dataStore": "local",
+    "accountStore": "local"
+  },
+  "currentAudit": "LIVE-STORAGE-AUDIT.json",
+  "currentReport": "LIVE-STORAGE-IMPLEMENTATION-REPORT.md",
+  "allApiRouteFiles": 85,
+  "routes": [
+    {
+      "file": "app/api/vehicles/[id]/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PUT",
+        "DELETE"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 15
+        },
+        {
+          "helper": "readDb",
+          "line": 27
+        },
+        {
+          "helper": "mutateDb",
+          "line": 35
+        },
+        {
+          "helper": "mutateDb",
+          "line": 101
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/vehicles/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 15
+        },
+        {
+          "helper": "mutateDb",
+          "line": 51
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/vehicle-repairs/route.ts",
+      "methods": [
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 21
+        },
+        {
+          "helper": "mutateDb",
+          "line": 112
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/vehicle-documents/[id]/route.ts",
+      "methods": [
+        "GET",
+        "PUT",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 15
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/vehicle-documents/[id]/files/[documentId]/route.ts",
+      "methods": [
+        "GET",
+        "PATCH"
+      ],
+      "directJsonCalls": [],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/vehicle-documents/route.ts",
+      "methods": [
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 13
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/parent/link/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 24
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/vehicle-documents/reminders/route.ts",
+      "methods": [
+        "POST"
+      ],
+      "directJsonCalls": [],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/notifications/route.ts",
+      "methods": [
+        "GET",
+        "PATCH"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 9
+        },
+        {
+          "helper": "mutateDb",
+          "line": 19
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/vehicle-documents/export/route.ts",
+      "methods": [
+        "GET"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 19
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/notices/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST",
+        "PATCH"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 24
+        },
+        {
+          "helper": "mutateDb",
+          "line": 54
+        },
+        {
+          "helper": "mutateDb",
+          "line": 66
+        },
+        {
+          "helper": "mutateDb",
+          "line": 81
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/logout/route.ts",
+      "methods": [
+        "POST",
+        "GET",
+        "OPTIONS"
+      ],
+      "directJsonCalls": [],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "No business-data store detected by static import tracing",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/checks/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 41
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/vehicle-documents/alerts/route.ts",
+      "methods": [
+        "GET"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 11
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/login/route.ts",
+      "methods": [
+        "POST",
+        "OPTIONS"
+      ],
+      "directJsonCalls": [],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/calendar/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST",
+        "DELETE"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 27
+        },
+        {
+          "helper": "mutateDb",
+          "line": 74
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/allocation/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 21
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/auth/register/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "directJsonCalls": [],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/auth/me/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET"
+      ],
+      "directJsonCalls": [],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/auth/logout/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST",
+        "GET"
+      ],
+      "directJsonCalls": [],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "No business-data store detected by static import tracing",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/auth/login/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "directJsonCalls": [],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/ai/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 40
+        },
+        {
+          "helper": "mutateDb",
+          "line": 66
+        },
+        {
+          "helper": "mutateDb",
+          "line": 88
+        },
+        {
+          "helper": "readDb",
+          "line": 141
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/users/[id]/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PUT",
+        "DELETE"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 65
+        },
+        {
+          "helper": "mutateDb",
+          "line": 151
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/users/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/routes/[id]/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PUT",
+        "DELETE"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 17
+        },
+        {
+          "helper": "mutateDb",
+          "line": 29
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/routes/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 16
+        },
+        {
+          "helper": "mutateDb",
+          "line": 47
+        },
+        {
+          "helper": "mutateDb",
+          "line": 66
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/register/route.ts",
+      "methods": [
+        "POST",
+        "OPTIONS"
+      ],
+      "directJsonCalls": [],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/substitute/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 27
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/people/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "POST",
+        "PATCH"
+      ],
+      "directJsonCalls": [],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/admin/trips/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "POST",
+        "PUT",
+        "DELETE"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 14
+        },
+        {
+          "helper": "mutateDb",
+          "line": 75
+        },
+        {
+          "helper": "mutateDb",
+          "line": 123
+        },
+        {
+          "helper": "mutateDb",
+          "line": 162
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/leaves/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST",
+        "DELETE"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 30
+        },
+        {
+          "helper": "mutateDb",
+          "line": 69
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/attendance/[personType]/[id]/route.ts",
+      "methods": [
+        "GET"
+      ],
+      "directJsonCalls": [],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": true,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/admin/tracking/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 14
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/trips/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 29
+        },
+        {
+          "helper": "mutateDb",
+          "line": 119
+        },
+        {
+          "helper": "mutateDb",
+          "line": 183
+        },
+        {
+          "helper": "mutateDb",
+          "line": 268
+        },
+        {
+          "helper": "mutateDb",
+          "line": 295
+        },
+        {
+          "helper": "mutateDb",
+          "line": 322
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/admin/settings/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PATCH",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 16
+        },
+        {
+          "helper": "mutateDb",
+          "line": 45
+        },
+        {
+          "helper": "mutateDb",
+          "line": 138
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/rfid/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST",
+        "PATCH"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 24
+        },
+        {
+          "helper": "mutateDb",
+          "line": 193
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/admin/reports/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 14
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/drivers/[id]/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PUT",
+        "DELETE"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 16
+        },
+        {
+          "helper": "mutateDb",
+          "line": 32
+        },
+        {
+          "helper": "mutateDb",
+          "line": 103
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/drivers/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 16
+        },
+        {
+          "helper": "mutateDb",
+          "line": 54
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/parents/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 19
+        },
+        {
+          "helper": "mutateDb",
+          "line": 68
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/attendance/management/route.ts",
+      "methods": [
+        "GET",
+        "POST",
+        "DELETE"
+      ],
+      "directJsonCalls": [],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": true,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/admin/notifications/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PATCH"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 14
+        },
+        {
+          "helper": "mutateDb",
+          "line": 50
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/portal/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 18
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/parents/[id]/route.ts",
+      "methods": [
+        "OPTIONS",
+        "PUT"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 17
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/students/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "POST",
+        "PATCH"
+      ],
+      "directJsonCalls": [],
+      "studentRepositoryImplemented": true,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/external-transport/students/route.ts",
+      "methods": [
+        "GET"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 20
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/fleet/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST",
+        "PATCH"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 32
+        },
+        {
+          "helper": "mutateDb",
+          "line": 65
+        },
+        {
+          "helper": "mutateDb",
+          "line": 105
+        },
+        {
+          "helper": "mutateDb",
+          "line": 148
+        },
+        {
+          "helper": "mutateDb",
+          "line": 182
+        },
+        {
+          "helper": "mutateDb",
+          "line": 199
+        },
+        {
+          "helper": "mutateDb",
+          "line": 226
+        },
+        {
+          "helper": "mutateDb",
+          "line": 258
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/students/[id]/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PUT",
+        "DELETE"
+      ],
+      "directJsonCalls": [],
+      "studentRepositoryImplemented": true,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/students/bulk/route.ts",
+      "methods": [
+        "POST",
+        "GET"
+      ],
+      "directJsonCalls": [],
+      "studentRepositoryImplemented": true,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/admin/monthly-transport-reports/route.ts",
+      "methods": [
+        "GET",
+        "PUT",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 12
+        },
+        {
+          "helper": "mutateDb",
+          "line": 30
+        },
+        {
+          "helper": "readDb",
+          "line": 41
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/admin/monthly-transport-reports/run/route.ts",
+      "methods": [
+        "POST"
+      ],
+      "directJsonCalls": [],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/reports/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 21
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/driver/me/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PUT"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 14
+        },
+        {
+          "helper": "mutateDb",
+          "line": 94
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/driver-documents/[id]/route.ts",
+      "methods": [
+        "POST",
+        "GET"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 17
+        },
+        {
+          "helper": "mutateDb",
+          "line": 42
+        },
+        {
+          "helper": "readDb",
+          "line": 71
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/repair-complaints/route.ts",
+      "methods": [
+        "GET",
+        "POST",
+        "PATCH"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 22
+        },
+        {
+          "helper": "mutateDb",
+          "line": 52
+        },
+        {
+          "helper": "mutateDb",
+          "line": 68
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/settings/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PATCH"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 13
+        },
+        {
+          "helper": "mutateDb",
+          "line": 22
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/student-routes/route.ts",
+      "methods": [
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 11
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/admin/dashboard/route.ts",
+      "methods": [
+        "GET"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 8
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/complaints/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST",
+        "PATCH"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 39
+        },
+        {
+          "helper": "mutateDb",
+          "line": 83
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/driver/bus/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 18
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/tracking/location/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 53
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/tracking/buses/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 19
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/routes/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 16
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/student-routes/[id]/pickups/route.ts",
+      "methods": [
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 21
+        },
+        {
+          "helper": "readDb",
+          "line": 38
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/routes/[id]/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PUT",
+        "DELETE"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 29
+        },
+        {
+          "helper": "mutateDb",
+          "line": 50
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/tracking/bus/[id]/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 23
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/settings/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PATCH",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 19
+        },
+        {
+          "helper": "mutateDb",
+          "line": 40
+        },
+        {
+          "helper": "mutateDb",
+          "line": 134
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/notifications/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PATCH"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 19
+        },
+        {
+          "helper": "mutateDb",
+          "line": 40
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/students/[id]/route.ts",
+      "methods": [
+        "OPTIONS",
+        "PUT"
+      ],
+      "directJsonCalls": [],
+      "studentRepositoryImplemented": true,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/students/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [],
+      "studentRepositoryImplemented": true,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/trips/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 40
+        },
+        {
+          "helper": "mutateDb",
+          "line": 86
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/trips/[id]/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PUT",
+        "DELETE"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 37
+        },
+        {
+          "helper": "mutateDb",
+          "line": 64
+        },
+        {
+          "helper": "mutateDb",
+          "line": 167
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/dashboard/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 26
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/operations-calendar/route.ts",
+      "methods": [
+        "GET"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 20
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/reports/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 21
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/operations-calendar/students/[id]/route.ts",
+      "methods": [
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 18
+        },
+        {
+          "helper": "mutateDb",
+          "line": 50
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/drivers/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 36
+        },
+        {
+          "helper": "mutateDb",
+          "line": 108
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/drivers/[id]/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PUT",
+        "DELETE"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 42
+        },
+        {
+          "helper": "mutateDb",
+          "line": 72
+        },
+        {
+          "helper": "mutateDb",
+          "line": 250
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/external-users/route.ts",
+      "methods": [
+        "GET",
+        "POST",
+        "PATCH"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 40
+        },
+        {
+          "helper": "mutateDb",
+          "line": 168
+        },
+        {
+          "helper": "mutateDb",
+          "line": 205
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/buses/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 33
+        },
+        {
+          "helper": "mutateDb",
+          "line": 81
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/alerts/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PATCH"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 15
+        },
+        {
+          "helper": "mutateDb",
+          "line": 55
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/schedule/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 22
+        },
+        {
+          "helper": "mutateDb",
+          "line": 70
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/buses/[id]/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PUT",
+        "DELETE"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 35
+        },
+        {
+          "helper": "readDb",
+          "line": 68
+        },
+        {
+          "helper": "mutateDb",
+          "line": 77
+        },
+        {
+          "helper": "mutateDb",
+          "line": 188
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/schedule/[id]/route.ts",
+      "methods": [
+        "OPTIONS",
+        "PUT",
+        "DELETE"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 21
+        },
+        {
+          "helper": "mutateDb",
+          "line": 56
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/external-users/[id]/documents/route.ts",
+      "methods": [
+        "GET"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 12
+        }
+      ],
+      "studentRepositoryImplemented": false,
+      "attendanceRepositoryImplemented": false,
+      "activeStorage": "JSON path remains active with current flags",
+      "acceptance": "Pending full hosted CRUD and frontend acceptance"
+    }
+  ]
+}

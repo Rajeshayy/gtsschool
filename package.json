@@ -1,0 +1,36 @@
+{
+  "name": "premia-portal",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "prestart": "node scripts/check-production.cjs",
+    "start": "next start",
+    "lint": "eslint app components lib middleware.ts next.config.ts",
+    "typecheck": "tsc --noEmit",
+    "seed:admin": "node scripts/seed-admin.js",
+    "seed:transport-admin": "node scripts/seed-transport-admin.js"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.5.2",
+    "@supabase/supabase-js": "^2.120.0",
+    "next": "^15.1.0",
+    "pg": "^8.23.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  },
+  "overrides": {
+    "next": {
+      "postcss": "8.5.23"
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.0.0",
+    "eslint": "^9.17.0",
+    "eslint-config-next": "^15.1.0",
+    "typescript": "^5.7.0"
+  }
+}

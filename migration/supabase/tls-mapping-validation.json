@@ -1,0 +1,11 @@
+{
+  "fieldMapping": "passed",
+  "sourceValidation": "passed",
+  "targetAllowlist": "passed",
+  "tlsInMemory": {
+    "approvedCertificate": "passed",
+    "wrongHostnameRejected": true,
+    "untrustedCaRejected": true
+  },
+  "hostedConnections": 0
+}

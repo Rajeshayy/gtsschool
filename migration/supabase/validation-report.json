@@ -1,0 +1,7288 @@
+{
+  "sourceMapping": {
+    "actualArrivalTimeMappedAsLocalClock": 80,
+    "issueRows": 0,
+    "sourceRowsLoaded": 0
+  },
+  "format": 2,
+  "mappingCollections": 57,
+  "mode": "read-only validation; no database or storage connection",
+  "inputFiles": [
+    {
+      "file": "data/premia.json",
+      "bytes": 317250,
+      "sha256": "e271c222ad50b16147c48bf80896f15c5f3c17358a475100bc4a6cc5110e2629"
+    },
+    {
+      "file": "data/analysis-seed-summary.json",
+      "bytes": 1019,
+      "sha256": "7fe348611466deaf92c3cdd8487999bdd72b48b8a46453f77904f03a218904f3"
+    },
+    {
+      "file": "data/backups/before-analysis-1794679585248.json",
+      "bytes": 7529,
+      "sha256": "9dea043ecaa6e5c5f7135a39a78a6086d16fbf73908cd1f41585df191743cefd"
+    },
+    {
+      "file": "../premia-backup-before-database-migration.json",
+      "bytes": 317250,
+      "sha256": "e271c222ad50b16147c48bf80896f15c5f3c17358a475100bc4a6cc5110e2629"
+    },
+    {
+      "file": "../portal-cleanup-checkpoint-20261201-112428.json",
+      "bytes": 19406,
+      "sha256": "9a49a79d7d0d323b52331249aaa980df483f11ca54f816b09c9f782286aca849"
+    }
+  ],
+  "ignoredToolingFiles": [
+    "package.json",
+    "package-lock.json",
+    "tsconfig.json",
+    ".next/",
+    "node_modules/"
+  ],
+  "duplicateBackupMatchesPrimary": true,
+  "sourceFilesRechecked": true,
+  "inventory": {
+    "repairComplaints": {
+      "shape": "array",
+      "entries": 0,
+      "proposedTable": "repair_complaints"
+    },
+    "teachers": {
+      "shape": "array",
+      "entries": 0,
+      "proposedTable": "transport_teachers"
+    },
+    "driverAttendance": {
+      "shape": "array",
+      "entries": 0,
+      "proposedTable": "driver_attendance"
+    },
+    "studentAttendance": {
+      "shape": "array",
+      "entries": 0,
+      "proposedTable": "legacy_attendance"
+    },
+    "teacherAttendance": {
+      "shape": "array",
+      "entries": 0,
+      "proposedTable": "teacher_transport_attendance"
+    },
+    "vehicleRepairs": {
+      "shape": "array",
+      "entries": 0,
+      "proposedTable": "vehicle_repairs"
+    },
+    "school": {
+      "shape": "object",
+      "entries": 10,
+      "proposedTable": "schools"
+    },
+    "vehicles": {
+      "shape": "array",
+      "entries": 4,
+      "proposedTable": "vehicles"
+    },
+    "vehicleDocuments": {
+      "shape": "array",
+      "entries": 0,
+      "proposedTable": "vehicle_documents"
+    },
+    "vehicleDocumentProfiles": {
+      "shape": "object",
+      "entries": 0,
+      "proposedTable": "vehicle_document_profiles"
+    },
+    "vehicleDocumentEvents": {
+      "shape": "array",
+      "entries": 0,
+      "proposedTable": "vehicle_document_events"
+    },
+    "vehicleDocumentReminders": {
+      "shape": "object",
+      "entries": 0,
+      "proposedTable": "vehicle_document_reminders"
+    },
+    "drivers": {
+      "shape": "array",
+      "entries": 5,
+      "proposedTable": "drivers"
+    },
+    "driverProfiles": {
+      "shape": "object",
+      "entries": 0,
+      "proposedTable": "driver_profiles"
+    },
+    "routes": {
+      "shape": "array",
+      "entries": 4,
+      "proposedTable": "routes"
+    },
+    "students": {
+      "shape": "array",
+      "entries": 44,
+      "proposedTable": "students"
+    },
+    "operationsHistory": {
+      "shape": "object",
+      "entries": 3,
+      "proposedTable": null
+    },
+    "monthlyTransportRecipients": {
+      "shape": "object",
+      "entries": 0,
+      "proposedTable": "monthly_report_recipients"
+    },
+    "monthlyTransportMail": {
+      "shape": "array",
+      "entries": 0,
+      "proposedTable": "monthly_report_deliveries"
+    },
+    "checks": {
+      "shape": "array",
+      "entries": 80,
+      "proposedTable": "pre_trip_checks"
+    },
+    "trips": {
+      "shape": "array",
+      "entries": 80,
+      "proposedTable": "trips"
+    },
+    "leaves": {
+      "shape": "array",
+      "entries": 0,
+      "proposedTable": "student_leaves"
+    },
+    "calendar": {
+      "shape": "array",
+      "entries": 1,
+      "proposedTable": "calendar_events"
+    },
+    "notices": {
+      "shape": "array",
+      "entries": 0,
+      "proposedTable": "notices"
+    },
+    "complaints": {
+      "shape": "array",
+      "entries": 0,
+      "proposedTable": "complaints"
+    },
+    "fuel": {
+      "shape": "array",
+      "entries": 4,
+      "proposedTable": "fuel_logs"
+    },
+    "jobs": {
+      "shape": "array",
+      "entries": 4,
+      "proposedTable": "maintenance_jobs"
+    },
+    "taps": {
+      "shape": "array",
+      "entries": 0,
+      "proposedTable": "rfid_taps"
+    },
+    "telemetry": {
+      "shape": "array",
+      "entries": 0,
+      "proposedTable": "telemetry"
+    },
+    "substitutes": {
+      "shape": "array",
+      "entries": 0,
+      "proposedTable": "substitutes"
+    },
+    "reports": {
+      "shape": "array",
+      "entries": 0,
+      "proposedTable": "daily_reports"
+    },
+    "alerts": {
+      "shape": "array",
+      "entries": 0,
+      "proposedTable": "alerts"
+    },
+    "pickupDrop": {
+      "shape": "array",
+      "entries": 0,
+      "proposedTable": "pickup_drop_snapshots"
+    },
+    "activities": {
+      "shape": "array",
+      "entries": 15,
+      "proposedTable": "activities"
+    },
+    "notifications": {
+      "shape": "array",
+      "entries": 1,
+      "proposedTable": "notifications"
+    },
+    "trackingLogs": {
+      "shape": "array",
+      "entries": 0,
+      "proposedTable": "tracking_points"
+    },
+    "schedules": {
+      "shape": "array",
+      "entries": 8,
+      "proposedTable": "transport_schedules"
+    },
+    "transportSettings": {
+      "shape": "object",
+      "entries": 13,
+      "proposedTable": "school_transport_settings"
+    },
+    "attendance": {
+      "shape": "array",
+      "entries": 160,
+      "proposedTable": "legacy_attendance"
+    },
+    "users": {
+      "shape": "array",
+      "entries": 4,
+      "proposedTable": "app_users"
+    },
+    "staffAttendance": {
+      "shape": "object",
+      "entries": 6,
+      "proposedTable": null
+    }
+  },
+  "totals": {
+    "candidate": 3,
+    "quarantined": 738,
+    "archive_only": 9
+  },
+  "collections": {
+    "vehicles": {
+      "candidate": 0,
+      "quarantined": 4,
+      "archive_only": 0
+    },
+    "drivers": {
+      "candidate": 0,
+      "quarantined": 5,
+      "archive_only": 0
+    },
+    "routes": {
+      "candidate": 0,
+      "quarantined": 4,
+      "archive_only": 0
+    },
+    "students": {
+      "candidate": 0,
+      "quarantined": 44,
+      "archive_only": 0
+    },
+    "checks": {
+      "candidate": 0,
+      "quarantined": 80,
+      "archive_only": 0
+    },
+    "trips": {
+      "candidate": 0,
+      "quarantined": 80,
+      "archive_only": 0
+    },
+    "calendar": {
+      "candidate": 0,
+      "quarantined": 1,
+      "archive_only": 0
+    },
+    "fuel": {
+      "candidate": 0,
+      "quarantined": 4,
+      "archive_only": 0
+    },
+    "jobs": {
+      "candidate": 0,
+      "quarantined": 4,
+      "archive_only": 0
+    },
+    "activities": {
+      "candidate": 0,
+      "quarantined": 15,
+      "archive_only": 0
+    },
+    "notifications": {
+      "candidate": 0,
+      "quarantined": 1,
+      "archive_only": 0
+    },
+    "schedules": {
+      "candidate": 0,
+      "quarantined": 8,
+      "archive_only": 0
+    },
+    "attendance": {
+      "candidate": 0,
+      "quarantined": 160,
+      "archive_only": 0
+    },
+    "users": {
+      "candidate": 0,
+      "quarantined": 4,
+      "archive_only": 0
+    },
+    "routes.stops": {
+      "candidate": 0,
+      "quarantined": 18,
+      "archive_only": 0
+    },
+    "routes.pickupPoints": {
+      "candidate": 0,
+      "quarantined": 5,
+      "archive_only": 0
+    },
+    "trips.log": {
+      "candidate": 0,
+      "quarantined": 240,
+      "archive_only": 0
+    },
+    "users.credentials": {
+      "candidate": 0,
+      "quarantined": 4,
+      "archive_only": 0
+    },
+    "users.externalProfile": {
+      "candidate": 0,
+      "quarantined": 1,
+      "archive_only": 0
+    },
+    "users.externalProfile.documents": {
+      "candidate": 0,
+      "quarantined": 4,
+      "archive_only": 0
+    },
+    "school": {
+      "candidate": 1,
+      "quarantined": 0,
+      "archive_only": 0
+    },
+    "transportSettings": {
+      "candidate": 1,
+      "quarantined": 0,
+      "archive_only": 0
+    },
+    "operationsHistory.students.states": {
+      "candidate": 0,
+      "quarantined": 44,
+      "archive_only": 0
+    },
+    "operationsHistory.assignments": {
+      "candidate": 0,
+      "quarantined": 4,
+      "archive_only": 0
+    },
+    "operationsHistory.since": {
+      "candidate": 1,
+      "quarantined": 0,
+      "archive_only": 0
+    },
+    "staffAttendance.staff": {
+      "candidate": 0,
+      "quarantined": 0,
+      "archive_only": 1
+    },
+    "staffAttendance.audit": {
+      "candidate": 0,
+      "quarantined": 0,
+      "archive_only": 2
+    },
+    "staffAttendance.challenges": {
+      "candidate": 0,
+      "quarantined": 0,
+      "archive_only": 5
+    },
+    "staffAttendance.sessions": {
+      "candidate": 0,
+      "quarantined": 0,
+      "archive_only": 1
+    },
+    "derived.routeAssignments": {
+      "candidate": 0,
+      "quarantined": 4,
+      "archive_only": 0
+    }
+  },
+  "reasonCounts": {
+    "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION": 734,
+    "DEMO_MARKER": 298,
+    "CONFLICTING_BUS_DRIVER_ASSIGNMENT": 5,
+    "DEMO_LINK": 340,
+    "NO_VERIFIED_ROUTE_GEOMETRY": 4,
+    "REVERSE_ONLY_BUS_ASSIGNMENT": 4,
+    "NO_ACTIVE_TRANSPORT_ASSIGNMENT": 10,
+    "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE": 160,
+    "KNOWN_DEVELOPMENT_PASSWORD": 2,
+    "UNVERIFIED_STOP_COORDINATES": 18,
+    "RETIRED_STAFF_ARCHIVE_ONLY": 3,
+    "RETIRED_CREDENTIAL_STATE_DO_NOT_LOAD": 6,
+    "ASSIGNMENT_REQUIRES_ROSTER_APPROVAL": 4
+  },
+  "files": [
+    {
+      "sourcePath": "users[2].externalProfile.documents[0]",
+      "bucket": "external-transport-documents",
+      "size": 313584,
+      "sha256": "b6e975e5ef100443b478e6706aa53286eab7caac5ecbedea70b715d672e412ac"
+    },
+    {
+      "sourcePath": "users[2].externalProfile.documents[1]",
+      "bucket": "external-transport-documents",
+      "size": 157816,
+      "sha256": "642264ecd516a95fa373cea8f3554d4e1fd8622c7d0246a600746c2c92d6d7a4"
+    },
+    {
+      "sourcePath": "users[2].externalProfile.documents[2]",
+      "bucket": "external-transport-documents",
+      "size": 313584,
+      "sha256": "b6e975e5ef100443b478e6706aa53286eab7caac5ecbedea70b715d672e412ac"
+    },
+    {
+      "sourcePath": "users[2].externalProfile.documents[3]",
+      "bucket": "external-transport-documents",
+      "size": 313584,
+      "sha256": "b6e975e5ef100443b478e6706aa53286eab7caac5ecbedea70b715d672e412ac"
+    }
+  ],
+  "records": [
+    {
+      "sourcePath": "vehicles[0]",
+      "target": "vehicles",
+      "disposition": "quarantined",
+      "reasons": [
+        "CONFLICTING_BUS_DRIVER_ASSIGNMENT",
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "vehicles[1]",
+      "target": "vehicles",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "vehicles[2]",
+      "target": "vehicles",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "vehicles[3]",
+      "target": "vehicles",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "drivers[0]",
+      "target": "drivers",
+      "disposition": "quarantined",
+      "reasons": [
+        "CONFLICTING_BUS_DRIVER_ASSIGNMENT",
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "drivers[1]",
+      "target": "drivers",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "drivers[2]",
+      "target": "drivers",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "drivers[3]",
+      "target": "drivers",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "drivers[4]",
+      "target": "drivers",
+      "disposition": "quarantined",
+      "reasons": [
+        "CONFLICTING_BUS_DRIVER_ASSIGNMENT",
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "routes[0]",
+      "target": "routes",
+      "disposition": "quarantined",
+      "reasons": [
+        "CONFLICTING_BUS_DRIVER_ASSIGNMENT",
+        "NO_VERIFIED_ROUTE_GEOMETRY",
+        "REVERSE_ONLY_BUS_ASSIGNMENT",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "routes[1]",
+      "target": "routes",
+      "disposition": "quarantined",
+      "reasons": [
+        "NO_VERIFIED_ROUTE_GEOMETRY",
+        "REVERSE_ONLY_BUS_ASSIGNMENT",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "routes[2]",
+      "target": "routes",
+      "disposition": "quarantined",
+      "reasons": [
+        "NO_VERIFIED_ROUTE_GEOMETRY",
+        "REVERSE_ONLY_BUS_ASSIGNMENT",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "routes[3]",
+      "target": "routes",
+      "disposition": "quarantined",
+      "reasons": [
+        "NO_VERIFIED_ROUTE_GEOMETRY",
+        "REVERSE_ONLY_BUS_ASSIGNMENT",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[0]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[1]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[2]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[3]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[4]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[5]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[6]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[7]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[8]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[9]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[10]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[11]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[12]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[13]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[14]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "NO_ACTIVE_TRANSPORT_ASSIGNMENT",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[15]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "NO_ACTIVE_TRANSPORT_ASSIGNMENT",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[16]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "NO_ACTIVE_TRANSPORT_ASSIGNMENT",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[17]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "NO_ACTIVE_TRANSPORT_ASSIGNMENT",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[18]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "NO_ACTIVE_TRANSPORT_ASSIGNMENT",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[19]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[20]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[21]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[22]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[23]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[24]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[25]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[26]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[27]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[28]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[29]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[30]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[31]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[32]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[33]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[34]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[35]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[36]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[37]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[38]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[39]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "NO_ACTIVE_TRANSPORT_ASSIGNMENT",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[40]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "NO_ACTIVE_TRANSPORT_ASSIGNMENT",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[41]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "NO_ACTIVE_TRANSPORT_ASSIGNMENT",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[42]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "NO_ACTIVE_TRANSPORT_ASSIGNMENT",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "students[43]",
+      "target": "students",
+      "disposition": "quarantined",
+      "reasons": [
+        "NO_ACTIVE_TRANSPORT_ASSIGNMENT",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[0]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[1]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[2]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[3]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[4]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[5]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[6]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[7]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[8]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[9]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[10]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[11]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[12]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[13]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[14]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[15]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[16]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[17]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[18]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[19]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[20]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[21]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[22]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[23]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[24]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[25]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[26]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[27]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[28]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[29]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[30]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[31]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[32]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[33]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[34]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[35]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[36]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[37]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[38]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[39]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[40]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[41]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[42]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[43]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[44]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[45]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[46]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[47]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[48]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[49]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[50]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[51]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[52]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[53]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[54]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[55]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[56]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[57]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[58]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[59]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[60]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[61]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[62]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[63]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[64]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[65]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[66]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[67]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[68]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[69]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[70]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[71]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[72]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[73]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[74]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[75]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[76]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[77]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[78]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "checks[79]",
+      "target": "pre_trip_checks",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[0]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[1]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[2]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[3]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[4]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[5]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[6]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[7]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[8]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[9]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[10]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[11]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[12]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[13]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[14]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[15]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[16]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[17]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[18]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[19]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[20]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[21]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[22]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[23]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[24]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[25]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[26]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[27]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[28]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[29]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[30]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[31]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[32]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[33]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[34]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[35]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[36]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[37]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[38]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[39]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[40]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[41]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[42]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[43]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[44]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[45]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[46]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[47]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[48]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[49]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[50]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[51]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[52]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[53]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[54]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[55]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[56]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[57]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[58]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[59]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[60]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[61]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[62]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[63]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[64]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[65]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[66]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[67]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[68]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[69]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[70]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[71]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[72]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[73]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[74]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[75]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[76]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[77]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[78]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[79]",
+      "target": "trips",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "calendar[0]",
+      "target": "calendar_events",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "fuel[0]",
+      "target": "fuel_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "fuel[1]",
+      "target": "fuel_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "fuel[2]",
+      "target": "fuel_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "fuel[3]",
+      "target": "fuel_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "jobs[0]",
+      "target": "maintenance_jobs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "jobs[1]",
+      "target": "maintenance_jobs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "jobs[2]",
+      "target": "maintenance_jobs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "jobs[3]",
+      "target": "maintenance_jobs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "activities[0]",
+      "target": "activities",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "activities[1]",
+      "target": "activities",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "activities[2]",
+      "target": "activities",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "activities[3]",
+      "target": "activities",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "activities[4]",
+      "target": "activities",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "activities[5]",
+      "target": "activities",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "activities[6]",
+      "target": "activities",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "activities[7]",
+      "target": "activities",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "activities[8]",
+      "target": "activities",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "activities[9]",
+      "target": "activities",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "activities[10]",
+      "target": "activities",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "activities[11]",
+      "target": "activities",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "activities[12]",
+      "target": "activities",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "activities[13]",
+      "target": "activities",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "activities[14]",
+      "target": "activities",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "notifications[0]",
+      "target": "notifications",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "schedules[0]",
+      "target": "transport_schedules",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "schedules[1]",
+      "target": "transport_schedules",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "schedules[2]",
+      "target": "transport_schedules",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "schedules[3]",
+      "target": "transport_schedules",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "schedules[4]",
+      "target": "transport_schedules",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "schedules[5]",
+      "target": "transport_schedules",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "schedules[6]",
+      "target": "transport_schedules",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "schedules[7]",
+      "target": "transport_schedules",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[0]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[1]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[2]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[3]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[4]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[5]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[6]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[7]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[8]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[9]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[10]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[11]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[12]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[13]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[14]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[15]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[16]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[17]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[18]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[19]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[20]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[21]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[22]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[23]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[24]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[25]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[26]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[27]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[28]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[29]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[30]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[31]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[32]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[33]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[34]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[35]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[36]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[37]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[38]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[39]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[40]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[41]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[42]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[43]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[44]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[45]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[46]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[47]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[48]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[49]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[50]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[51]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[52]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[53]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[54]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[55]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[56]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[57]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[58]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[59]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[60]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[61]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[62]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[63]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[64]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[65]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[66]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[67]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[68]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[69]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[70]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[71]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[72]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[73]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[74]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[75]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[76]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[77]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[78]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[79]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[80]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[81]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[82]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[83]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[84]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[85]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[86]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[87]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[88]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[89]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[90]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[91]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[92]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[93]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[94]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[95]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[96]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[97]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[98]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[99]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[100]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[101]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[102]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[103]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[104]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[105]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[106]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[107]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[108]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[109]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[110]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[111]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[112]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[113]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[114]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[115]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[116]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[117]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[118]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[119]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[120]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[121]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[122]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[123]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[124]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[125]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[126]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[127]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[128]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[129]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[130]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[131]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[132]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[133]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[134]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[135]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[136]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[137]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[138]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[139]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[140]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[141]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[142]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[143]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[144]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[145]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[146]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[147]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[148]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[149]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[150]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[151]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[152]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[153]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[154]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[155]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[156]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[157]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[158]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "attendance[159]",
+      "target": "legacy_attendance",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "LEGACY_MARK_NOT_LIVE_TRANSPORT_ATTENDANCE",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "users[0]",
+      "target": "app_users",
+      "disposition": "quarantined",
+      "reasons": [
+        "KNOWN_DEVELOPMENT_PASSWORD",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "users[1]",
+      "target": "app_users",
+      "disposition": "quarantined",
+      "reasons": [
+        "KNOWN_DEVELOPMENT_PASSWORD",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "users[2]",
+      "target": "app_users",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "users[3]",
+      "target": "app_users",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "routes[0].stops[0]",
+      "target": "route_stops",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION",
+        "UNVERIFIED_STOP_COORDINATES"
+      ]
+    },
+    {
+      "sourcePath": "routes[0].stops[1]",
+      "target": "route_stops",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION",
+        "UNVERIFIED_STOP_COORDINATES"
+      ]
+    },
+    {
+      "sourcePath": "routes[0].stops[2]",
+      "target": "route_stops",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION",
+        "UNVERIFIED_STOP_COORDINATES"
+      ]
+    },
+    {
+      "sourcePath": "routes[0].stops[3]",
+      "target": "route_stops",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION",
+        "UNVERIFIED_STOP_COORDINATES"
+      ]
+    },
+    {
+      "sourcePath": "routes[0].stops[4]",
+      "target": "route_stops",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION",
+        "UNVERIFIED_STOP_COORDINATES"
+      ]
+    },
+    {
+      "sourcePath": "routes[0].pickupPoints[0]",
+      "target": "route_pickup_points",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "routes[1].stops[0]",
+      "target": "route_stops",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION",
+        "UNVERIFIED_STOP_COORDINATES"
+      ]
+    },
+    {
+      "sourcePath": "routes[1].stops[1]",
+      "target": "route_stops",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION",
+        "UNVERIFIED_STOP_COORDINATES"
+      ]
+    },
+    {
+      "sourcePath": "routes[1].stops[2]",
+      "target": "route_stops",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION",
+        "UNVERIFIED_STOP_COORDINATES"
+      ]
+    },
+    {
+      "sourcePath": "routes[1].stops[3]",
+      "target": "route_stops",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION",
+        "UNVERIFIED_STOP_COORDINATES"
+      ]
+    },
+    {
+      "sourcePath": "routes[1].stops[4]",
+      "target": "route_stops",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION",
+        "UNVERIFIED_STOP_COORDINATES"
+      ]
+    },
+    {
+      "sourcePath": "routes[1].pickupPoints[0]",
+      "target": "route_pickup_points",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "routes[2].stops[0]",
+      "target": "route_stops",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION",
+        "UNVERIFIED_STOP_COORDINATES"
+      ]
+    },
+    {
+      "sourcePath": "routes[2].stops[1]",
+      "target": "route_stops",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION",
+        "UNVERIFIED_STOP_COORDINATES"
+      ]
+    },
+    {
+      "sourcePath": "routes[2].stops[2]",
+      "target": "route_stops",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION",
+        "UNVERIFIED_STOP_COORDINATES"
+      ]
+    },
+    {
+      "sourcePath": "routes[2].stops[3]",
+      "target": "route_stops",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION",
+        "UNVERIFIED_STOP_COORDINATES"
+      ]
+    },
+    {
+      "sourcePath": "routes[2].pickupPoints[0]",
+      "target": "route_pickup_points",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "routes[3].stops[0]",
+      "target": "route_stops",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION",
+        "UNVERIFIED_STOP_COORDINATES"
+      ]
+    },
+    {
+      "sourcePath": "routes[3].stops[1]",
+      "target": "route_stops",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION",
+        "UNVERIFIED_STOP_COORDINATES"
+      ]
+    },
+    {
+      "sourcePath": "routes[3].stops[2]",
+      "target": "route_stops",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION",
+        "UNVERIFIED_STOP_COORDINATES"
+      ]
+    },
+    {
+      "sourcePath": "routes[3].stops[3]",
+      "target": "route_stops",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION",
+        "UNVERIFIED_STOP_COORDINATES"
+      ]
+    },
+    {
+      "sourcePath": "routes[3].pickupPoints[0]",
+      "target": "route_pickup_points",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "routes[3].pickupPoints[1]",
+      "target": "route_pickup_points",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_MARKER",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[0].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[0].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[0].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[1].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[1].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[1].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[2].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[2].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[2].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[3].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[3].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[3].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[4].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[4].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[4].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[5].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[5].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[5].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[6].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[6].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[6].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[7].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[7].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[7].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[8].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[8].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[8].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[9].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[9].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[9].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[10].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[10].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[10].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[11].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[11].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[11].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[12].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[12].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[12].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[13].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[13].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[13].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[14].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[14].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[14].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[15].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[15].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[15].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[16].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[16].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[16].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[17].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[17].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[17].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[18].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[18].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[18].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[19].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[19].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[19].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[20].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[20].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[20].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[21].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[21].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[21].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[22].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[22].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[22].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[23].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[23].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[23].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[24].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[24].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[24].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[25].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[25].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[25].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[26].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[26].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[26].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[27].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[27].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[27].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[28].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[28].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[28].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[29].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[29].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[29].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[30].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[30].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[30].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[31].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[31].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[31].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[32].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[32].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[32].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[33].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[33].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[33].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[34].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[34].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[34].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[35].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[35].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[35].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[36].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[36].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[36].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[37].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[37].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[37].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[38].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[38].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[38].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[39].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[39].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[39].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[40].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[40].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[40].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[41].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[41].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[41].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[42].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[42].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[42].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[43].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[43].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[43].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[44].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[44].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[44].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[45].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[45].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[45].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[46].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[46].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[46].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[47].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[47].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[47].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[48].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[48].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[48].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[49].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[49].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[49].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[50].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[50].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[50].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[51].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[51].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[51].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[52].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[52].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[52].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[53].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[53].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[53].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[54].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[54].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[54].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[55].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[55].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[55].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[56].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[56].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[56].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[57].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[57].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[57].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[58].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[58].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[58].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[59].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[59].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[59].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[60].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[60].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[60].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[61].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[61].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[61].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[62].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[62].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[62].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[63].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[63].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[63].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[64].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[64].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[64].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[65].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[65].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[65].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[66].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[66].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[66].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[67].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[67].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[67].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[68].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[68].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[68].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[69].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[69].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[69].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[70].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[70].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[70].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[71].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[71].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[71].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[72].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[72].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[72].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[73].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[73].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[73].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[74].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[74].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[74].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[75].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[75].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[75].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[76].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[76].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[76].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[77].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[77].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[77].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[78].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[78].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[78].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[79].log[0]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[79].log[1]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "trips[79].log[2]",
+      "target": "trip_student_logs",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "users[0].credentials",
+      "target": "app_user_credentials",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "users[1].credentials",
+      "target": "app_user_credentials",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "users[2].externalProfile",
+      "target": "supervisor_profiles",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "users[2].externalProfile.documents[0]",
+      "target": "document_objects",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "users[2].externalProfile.documents[1]",
+      "target": "document_objects",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "users[2].externalProfile.documents[2]",
+      "target": "document_objects",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "users[2].externalProfile.documents[3]",
+      "target": "document_objects",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "users[2].credentials",
+      "target": "app_user_credentials",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "users[3].credentials",
+      "target": "app_user_credentials",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "school",
+      "target": "schools",
+      "disposition": "candidate",
+      "reasons": []
+    },
+    {
+      "sourcePath": "transportSettings",
+      "target": "school_transport_settings",
+      "disposition": "candidate",
+      "reasons": []
+    },
+    {
+      "sourcePath": "operationsHistory.students[0].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[1].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[2].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[3].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[4].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[5].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[6].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[7].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[8].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[9].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[10].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[11].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[12].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "DEMO_LINK",
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[13].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[14].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[15].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[16].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[17].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[18].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[19].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[20].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[21].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[22].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[23].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[24].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[25].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[26].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[27].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[28].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[29].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[30].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[31].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[32].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[33].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[34].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[35].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[36].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[37].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[38].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[39].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[40].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[41].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[42].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.students[43].states[0]",
+      "target": "student_transport_states",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.assignments[0][0]",
+      "target": "route_assignment_history",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.assignments[1][0]",
+      "target": "route_assignment_history",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.assignments[2][0]",
+      "target": "route_assignment_history",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.assignments[3][0]",
+      "target": "route_assignment_history",
+      "disposition": "quarantined",
+      "reasons": [
+        "SOURCE_RECORD_REQUIRES_OWNER_VERIFICATION"
+      ]
+    },
+    {
+      "sourcePath": "operationsHistory.since",
+      "target": "school_transport_settings.details",
+      "disposition": "candidate",
+      "reasons": []
+    },
+    {
+      "sourcePath": "staffAttendance.staff[0]",
+      "target": null,
+      "disposition": "archive_only",
+      "reasons": [
+        "DEMO_LINK",
+        "RETIRED_STAFF_ARCHIVE_ONLY"
+      ]
+    },
+    {
+      "sourcePath": "staffAttendance.audit[0]",
+      "target": null,
+      "disposition": "archive_only",
+      "reasons": [
+        "RETIRED_STAFF_ARCHIVE_ONLY"
+      ]
+    },
+    {
+      "sourcePath": "staffAttendance.audit[1]",
+      "target": null,
+      "disposition": "archive_only",
+      "reasons": [
+        "RETIRED_STAFF_ARCHIVE_ONLY"
+      ]
+    },
+    {
+      "sourcePath": "staffAttendance.challenges[0]",
+      "target": null,
+      "disposition": "archive_only",
+      "reasons": [
+        "RETIRED_CREDENTIAL_STATE_DO_NOT_LOAD"
+      ]
+    },
+    {
+      "sourcePath": "staffAttendance.challenges[1]",
+      "target": null,
+      "disposition": "archive_only",
+      "reasons": [
+        "RETIRED_CREDENTIAL_STATE_DO_NOT_LOAD"
+      ]
+    },
+    {
+      "sourcePath": "staffAttendance.challenges[2]",
+      "target": null,
+      "disposition": "archive_only",
+      "reasons": [
+        "RETIRED_CREDENTIAL_STATE_DO_NOT_LOAD"
+      ]
+    },
+    {
+      "sourcePath": "staffAttendance.challenges[3]",
+      "target": null,
+      "disposition": "archive_only",
+      "reasons": [
+        "RETIRED_CREDENTIAL_STATE_DO_NOT_LOAD"
+      ]
+    },
+    {
+      "sourcePath": "staffAttendance.challenges[4]",
+      "target": null,
+      "disposition": "archive_only",
+      "reasons": [
+        "RETIRED_CREDENTIAL_STATE_DO_NOT_LOAD"
+      ]
+    },
+    {
+      "sourcePath": "staffAttendance.sessions[0]",
+      "target": null,
+      "disposition": "archive_only",
+      "reasons": [
+        "RETIRED_CREDENTIAL_STATE_DO_NOT_LOAD"
+      ]
+    },
+    {
+      "sourcePath": "derived.routeAssignments[0]",
+      "target": "route_assignments",
+      "disposition": "quarantined",
+      "reasons": [
+        "ASSIGNMENT_REQUIRES_ROSTER_APPROVAL",
+        "CONFLICTING_BUS_DRIVER_ASSIGNMENT",
+        "DEMO_LINK"
+      ]
+    },
+    {
+      "sourcePath": "derived.routeAssignments[1]",
+      "target": "route_assignments",
+      "disposition": "quarantined",
+      "reasons": [
+        "ASSIGNMENT_REQUIRES_ROSTER_APPROVAL",
+        "DEMO_LINK"
+      ]
+    },
+    {
+      "sourcePath": "derived.routeAssignments[2]",
+      "target": "route_assignments",
+      "disposition": "quarantined",
+      "reasons": [
+        "ASSIGNMENT_REQUIRES_ROSTER_APPROVAL",
+        "DEMO_LINK"
+      ]
+    },
+    {
+      "sourcePath": "derived.routeAssignments[3]",
+      "target": "route_assignments",
+      "disposition": "quarantined",
+      "reasons": [
+        "ASSIGNMENT_REQUIRES_ROSTER_APPROVAL",
+        "DEMO_LINK"
+      ]
+    }
+  ]
+}

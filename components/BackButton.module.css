@@ -1,0 +1,46 @@
+.button {
+  display: grid;
+  place-items: center;
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--blue);
+  border-radius: var(--r-control);
+  background: var(--pri-soft);
+  color: var(--blue);
+  cursor: pointer;
+  transition: background-color var(--motion-fast), border-color var(--motion-fast), color var(--motion-fast);
+}
+
+.button svg {
+  transition: transform var(--motion-fast) var(--motion-ease);
+}
+
+@media (hover: hover) {
+  .button:hover {
+    background-color: var(--blue);
+    border-color: var(--blue);
+    color: var(--surface);
+  }
+
+  .button:hover svg {
+    transform: translateX(-3px);
+  }
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button,
+  .button svg {
+    transition: none;
+  }
+
+  .button:hover svg {
+    transform: none;
+  }
+}

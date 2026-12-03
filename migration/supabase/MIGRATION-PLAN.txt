@@ -1,0 +1,136 @@
+PREMIA TRANSPORT DATA MIGRATION — APPROVAL COPY
+
+SCOPE
+This package contains guarded staging DDL, read-only verification SQL, a
+field-by-field mapping, and an offline validation report. It has no importer,
+hosted connection command, configured hosted target, credentials, or application
+adapter. Existing login, application, production configuration, source JSON and
+upload files are untouched. No source records or files have been loaded anywhere.
+
+ARTIFACTS
+001_staging_schema.sql        Empty schema only, gated on project identity and TLS.
+002_verify_empty_staging.sql  Verifies exact inventory, grants, RLS and emptiness.
+schema-inventory.json         Expected 55 staging table names.
+staging-allowlist.json        Intentionally empty until a real target is approved.
+staging-target.cjs            Offline target and TLS validation. Does not dial a host.
+field-map.cjs                 Source key, target column, type and disposition per field.
+dry-run.cjs                   Reads JSON and documents and emits a redacted report.
+validation-report.json        Per-row classifications, source and document checksums.
+sql-validation.json           Isolated PostgreSQL test result.
+tls-mapping-validation.json   In-memory TLS and transformation test result.
+
+STAGING IDENTITY AND TLS
+1. Independently confirm the actual STAGING project reference in the Supabase
+   dashboard. Record its exact direct hostname (db.<ref>.supabase.co), database,
+   port 5432, dedicated premia_staging_... login and SHA-256 of the DER-encoded
+   trusted CA. Have a second operator compare the reviewed entry with the
+   dashboard. Only then add exactly one approved staging-allowlist.json entry
+   with keys projectRef, purpose (isolated-staging), host, port, database,
+   username and caSha256. Never add a production endpoint. Keep the reviewing
+   copy of the allowlist trusted and independent of the supplied connection URL.
+2. A staging owner independent of the migration login provisions a protected
+   staging_control schema and one approved_target table with project_ref text,
+   approval_nonce text, database_name name, migration_role name, purpose text.
+   The owner records the verified staging reference, database name, migration
+   login, isolated-staging purpose and a privately supplied 64-character random
+   hex nonce. Exclude the control schema from the Data API. Revoke API/PUBLIC
+   access. Grant the migration login schema USAGE and table SELECT only.
+   It must have no switchable role that can change the marker. Pre-provision
+   btree_gist in the trusted extensions schema and grant only necessary usage.
+3. A future reviewed runner must call approveStagingTarget before any socket
+   opens. Use the returned explicit parameters, not a supplied URL or inherited
+   PG/TLS environment options. The helper accepts only one exact direct endpoint
+   and sslmode=verify-full. It pins the approved CA, checks the endpoint name
+   and verifies the established TLS socket's chain, hostname and protocol.
+   Poolers, alternate ports, addresses, generic postgres credentials, weak TLS
+   modes and extra URL parameters fail closed.
+4. On that same verified session, bind the approved project reference and nonce
+   to premia.approved_project_ref and premia.approved_staging_nonce without
+   printing secrets or using shell history. DDL matches the protected marker,
+   current database and actual session login and checks pg_stat_ssl for TLS.
+   Neither a session setting alone nor the existence of an empty database is
+   sufficient evidence of approved staging.
+
+AUTHORIZATION AND EMPTY-SCHEMA VERIFICATION
+Use an independently authorized audit role whose row counts are not filtered by
+RLS. The verifier compares the exact table names, detects unexpected relations
+and routines, and requires anon, authenticated, service_role and authenticator.
+It checks PUBLIC, API roles and roles reachable through SET ROLE, including
+schema usage/create, table and column grants, applicable default table grants
+and unexpected policies. Both ENABLE and FORCE RLS are required. These checks
+must pass in the actual approved staging project before further work. A hosted
+review must also confirm that all three application schemas and staging_control
+are absent from the Data API exposed schema list. The SQL verifier cannot read
+Supabase control-plane settings. Runtime grants, Storage buckets and download
+policies need a separate review. Keep phase-one local scrypt sign-in unchanged.
+
+FIELD MAPPING AND QUARANTINE
+Read only data/premia.json as the migration source. The older/same-content backups
+and analysis summary are recovery and provenance records. Use mapping entries that
+name each accepted source field, target column and validation type. The ~ marker
+allows a named validated field in details. The - marker keeps a field out of
+that row: it is either a child collection, an independently validated credential,
+or retained only in the source archive. Unexpected fields, malformed required
+values and unresolved references must block promotion. No value may be guessed.
+
+Derived columns:
+  - Supply school_id from the verified explicit source scope or a resolved
+    same-school parent. Missing or cross-school references stay quarantined.
+  - Keep legacy entity IDs as text and require globally unique login IDs.
+    Keep admission IDs as text, including leading zeros.
+  - For nested rows, carry through the verified trip, student, document owner,
+    route, or report ID. Derive missing child IDs deterministically from the
+    original parent/source ID plus child ID or immutable snapshot ordinal.
+    Preserve stop and report-row ordinals. Keep status and date scopes.
+  - Preserve actualArrivalTime exactly as actual_arrival_time (local TIME),
+    distinct from startedAt/endedAt (TIMESTAMPTZ). Clock-only trip event times
+    use the validated service date and Asia/Kolkata offset; instants retain
+    their explicit offset. Unknown timezone/date context blocks promotion.
+  - Model route, bus and driver assignments as non-overlapping half-open date
+    ranges [from,to). An adjacent assignment is allowed. Verified teacher
+    attendance references a dated route/bus assignment. Assignment period
+    edits that would invalidate a recorded mark fail. Do not guess start dates
+    or choose a driver based on a conflicting one-way reference.
+  - Enforce role-specific parent, driver, supervisor and repair relationships.
+    Deduce no parent account from a phone number.
+  - Store scrypt hashes only in transport_credentials after explicit account
+    approval. Never copy OTPs or retired challenges, sessions or other
+    authentication state into operational details. Do not seed default users.
+  - Keep legacy attendance and demo trips out of live attendance. Student
+    transport attendance continues to derive from authorized trip logs.
+  - Keep upload owner and object IDs distinct. Verify sizes and SHA-256;
+    use non-overwriting private object paths only after separate authorization.
+
+DRY RUN AND LOCAL VERIFICATION
+Run from repository root:
+  node migration/supabase/dry-run.cjs
+The report is redacted and repeatable. Candidate means eligible for configuration
+review, never ready to load. Keep demo and demo-linked data, unverified identity,
+incomplete relationships and conflicting assignments quarantined. Retired
+authentication rows stay archive-only. The script rechecks original JSON and file
+bytes before reporting; no target data is emitted or persisted.
+
+Testing used in-memory PostgreSQL 17.5 with btree_gist. Positive DDL/fixture tests
+run with a local audit owner and omit only the independent-marker ACL and wire TLS
+predicates in the test copy because the in-memory engine has no live TLS socket.
+Negative local SQL tests exercise wrong/missing identities, writable marker
+grants and plaintext rejection; the local harness substitutes current_user for
+session_user when simulating migration-role permissions through SET ROLE.
+An independent in-memory TLS handshake verifies the approved synthetic certificate
+and rejects a wrong name and untrusted CA. The delivered SQL retains every hosted
+guard. No hosted connection, project ACL test or real certificate pin was attempted.
+
+APPROVAL AND CUTOVER
+A. Approve these artifacts and identify an isolated staging project. Verify its
+   CA pin and protected marker before separately authorizing empty DDL.
+B. Approve verified roster, assignment dates, account ownership and remaining
+   nested/archive decisions. Rerun the validator from a frozen source snapshot.
+C. Only after explicit authorization, write and review an idempotent loader,
+   then run it by dependency order. Start with school/settings and core entities,
+   then approved relationships, trips and operations, followed by reports and
+   verified private objects. Reconcile each source record and file, and never
+   replay outbound notifications from imported history.
+D. Approve the server adapter, least-privilege grants, all six role/school tests,
+   staging backup/restore and production cutover independently. Keep source
+   originals intact. Reconcile later writes before any rollback to JSON.
+   Production and hosted staging remain untouched by this package.

@@ -1,0 +1,97 @@
+SCHOOL_TRANSPORT_PROJECT — PRODUCTION REVIEW
+Project reference: yaoybwmxtkafojyxqlrz
+
+No production SQL, writes, credentials, storage uploads or cutover were performed.
+The configured public Supabase URL matches this project. The read-only REST
+probe returned 404/PGRST205 for public.schools through the API and 401 for
+the OpenAPI catalog. A public API result does not prove a table is absent;
+PostgREST visibility can differ from the PostgreSQL catalog. Preserve any
+manually created schools relation and all existing rows.
+
+NEXT ACTION — READ-ONLY CATALOG
+Open School_Transport_Project (yaoybwmxtkafojyxqlrz) in the Supabase dashboard.
+Under SQL Editor, paste the complete contents of 000_inspect_production_catalog.sql,
+run it and return the catalog result sets. This script uses BEGIN READ ONLY
+and ROLLBACK. It reports schema, table names, columns, constraints and policies,
+without reading school rows or credentials. In local PowerShell, this command
+copies the complete script to the clipboard:
+  Get-Content -Raw -LiteralPath .\migration\supabase\000_inspect_production_catalog.sql | Set-Clipboard
+
+Do not run 001_staging_schema.sql on this production project. It is an existing
+staging-only guard and remains unchanged. After reviewing the catalog, author a
+separate production-specific additive migration that preserves existing relations,
+avoids a second school table, and reconciles conflicts without overwriting data.
+Review and explicitly approve that SQL and the exact import-plan SHA before any
+production apply or bulk import is considered.
+
+RELATIONAL MODEL AND NAMING
+The existing draft contains 55 tables in transport, transport_credentials and
+migration_review, plus the separately reviewed directory function. The ERD is
+TRANSPORT-ERD.mmd. app_users.role is the existing single role authority;
+supervisor_profiles models external transport users; route_pickup_points models
+pickup points; student_transport_periods models historical assignments;
+document_objects models uploaded file identities and their typed owners. Student
+transport attendance is derived from trip_student_logs rather than stored as
+a second live attendance copy. The current source has no student document
+collection; private student document storage requires separately approved
+ownership and Storage policy design. Do not add a duplicate business table
+merely to create an alternate name.
+
+DEMO IMPORT
+Run this offline anytime:
+  node .\migration\supabase\demo-import.cjs --dry-run
+The redacted report identifies every source entry and its disposition. Rows
+are built in dependency order, with existing explicit IDs unchanged and
+deterministic IDs for child rows without source IDs. Every insertable row is
+flagged details.dataClassification=demo. Route, driver and bus hints are
+retained as hints without creating operational assignments with invented dates.
+No login credentials, private document objects or retired authentication
+state are inserted. Legacy attendance is kept as demo history only.
+The import engine uses parameterized statements, a transaction advisory lock,
+deferred foreign keys, chunks of up to 50 rows, and a per-row ledger. Existing
+records are never updated or deleted. An unreviewed identity collision rolls
+back the whole transaction. Exact retries are checked against the ledger.
+A failed run returns a redacted locator and SQLSTATE for a review log. Keep the
+dry-run disposition report outside the executor because excluded rows are not
+written to the database. There is deliberately no hosted apply CLI yet.
+The reviewed caller must use a dedicated checked-out connection, validate target
+and TLS independently, and bind an explicit approval to the exact source and
+plan SHA. Bulk apply is a separate authorization.
+
+APPLICATION WIRING AND LIMITS
+The browser and server Supabase clients already exist. The Next.js external
+transport directory now has an optional server-only PostgreSQL path. It checks
+the existing signed session first. A dedicated PostgreSQL role can execute only
+the narrow directory function. RLS, school scoping and column-level grants
+restrict the function to student name, class and route, and exclude demo
+records from the live directory. The review SQL is 004_external_directory_review.sql.
+The directory flag defaults to JSON. Do not enable it in production before the
+catalog, SQL, login mapping, and role access are independently approved.
+
+Runtime settings for that read path, kept in the server's secret store:
+  TRANSPORT_DIRECTORY_BACKEND=postgres
+  SUPABASE_DIRECTORY_DATABASE_URL (dedicated premia_directory_reader login)
+  SUPABASE_DIRECTORY_CA (approved project CA PEM, one certificate)
+  SUPABASE_DIRECTORY_CA_SHA256 (certificate DER SHA-256)
+Use the exact direct project endpoint, port 5432 and sslmode=verify-full.
+Keep AUTH_MODE=local and SESSION_SECRET unchanged. Do not use a secret/API
+service-role key in the browser or for this directory. The review SQL does
+not create or publish a login password. The existing public variables remain
+public and contain only the Supabase URL and publishable/anon key.
+
+The directory read is one integration slice. Remaining modules, sessions, writes,
+upload paths, jobs and portal refreshes still use the existing store. A full
+cutover requires an async relational repository for all callers, atomic write
+transactions preserving current invariants, least-privilege policies for each
+workflow, and post-approval provisioning of supported user accounts without
+importing development credentials. No public launch or production mode switch
+is approved by this review.
+
+VALIDATION
+The integration test uses in-memory PostgreSQL and synthetic rows to test
+approval rejection, insert/retry behavior, rollback on conflict, RLS, privacy,
+school isolation, and demo filtering. It checks the current source projection
+against table columns without loading the source records. Use the project's
+existing attendance and role-retirement scripts for regression smoke checks.
+Real sign-in and all 20 production workflows require the completed approved
+integration and separate permission to exercise production writes.

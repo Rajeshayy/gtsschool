@@ -1,0 +1,47 @@
+{
+  "projectRef": "loepvqirejlkgsewzzkx",
+  "applied": [
+    "006_auth_access_review.sql",
+    "007_public_registration_review.sql",
+    "008_managed_account_creation_review.sql",
+    "010_account_management_review.sql"
+  ],
+  "roles": [
+    {
+      "rolname": "premia_account_manager",
+      "rolcanlogin": false,
+      "rolsuper": false,
+      "rolbypassrls": false
+    },
+    {
+      "rolname": "premia_auth_reader",
+      "rolcanlogin": false,
+      "rolsuper": false,
+      "rolbypassrls": false
+    },
+    {
+      "rolname": "premia_managed_account_creator",
+      "rolcanlogin": false,
+      "rolsuper": false,
+      "rolbypassrls": false
+    },
+    {
+      "rolname": "premia_registration_writer",
+      "rolcanlogin": false,
+      "rolsuper": false,
+      "rolbypassrls": false
+    },
+    {
+      "rolname": "premia_runtime",
+      "rolcanlogin": false,
+      "rolsuper": false,
+      "rolbypassrls": false
+    }
+  ],
+  "counts": {
+    "accounts": 0,
+    "credentials": 0,
+    "imported_ledger": 537
+  },
+  "tlsVerified": true
+}

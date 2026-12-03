@@ -1,0 +1,20 @@
+
+# Local dependencies, build output and caches
+/node_modules/
+/.next/
+/out/
+/*.tsbuildinfo
+/tmp/
+/artifacts/
+
+# Local configuration and private records
+/.env*
+!/.env.example
+/data/*.json
+/data/*.tmp
+/data/driver-documents/
+/data/backups/
+/data/external-transport-documents/
+/data/vehicle-repair-bills/
+/data/vehicle-documents/
+/data/staff-attendance-evidence/

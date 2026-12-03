@@ -1,0 +1,284 @@
+{
+  "projectRef": "loepvqirejlkgsewzzkx",
+  "sourceSha256": "e271c222ad50b16147c48bf80896f15c5f3c17358a475100bc4a6cc5110e2629",
+  "planSha256": "a4c14cd60208b0abf531356512de840d19342b9cdf7e8785438e5334c75c811c",
+  "tlsVerified": true,
+  "tableCount": 52,
+  "allForcedRls": true,
+  "totalRows": 537,
+  "tableCounts": [
+    {
+      "table_name": "activities",
+      "total": 15,
+      "demo": 15
+    },
+    {
+      "table_name": "alert_notes",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "alerts",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "app_users",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "calendar_events",
+      "total": 1,
+      "demo": 1
+    },
+    {
+      "table_name": "complaint_notes",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "complaints",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "daily_report_rows",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "daily_reports",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "document_objects",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "driver_attendance",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "driver_profiles",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "drivers",
+      "total": 3,
+      "demo": 3
+    },
+    {
+      "table_name": "fuel_logs",
+      "total": 3,
+      "demo": 3
+    },
+    {
+      "table_name": "legacy_attendance",
+      "total": 120,
+      "demo": 120
+    },
+    {
+      "table_name": "maintenance_jobs",
+      "total": 3,
+      "demo": 3
+    },
+    {
+      "table_name": "monthly_report_deliveries",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "monthly_report_recipients",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "notices",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "notifications",
+      "total": 1,
+      "demo": 1
+    },
+    {
+      "table_name": "pickup_drop_snapshots",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "pre_trip_checks",
+      "total": 60,
+      "demo": 60
+    },
+    {
+      "table_name": "repair_complaints",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "rfid_taps",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "route_assignment_history",
+      "total": 3,
+      "demo": 3
+    },
+    {
+      "table_name": "route_assignments",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "route_pickup_points",
+      "total": 4,
+      "demo": 4
+    },
+    {
+      "table_name": "route_stops",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "routes",
+      "total": 3,
+      "demo": 3
+    },
+    {
+      "table_name": "school_transport_settings",
+      "total": 1,
+      "demo": 1
+    },
+    {
+      "table_name": "schools",
+      "total": 1,
+      "demo": 1
+    },
+    {
+      "table_name": "student_attendance",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "student_leaves",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "student_transport_events",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "student_transport_periods",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "student_transport_states",
+      "total": 35,
+      "demo": 35
+    },
+    {
+      "table_name": "students",
+      "total": 35,
+      "demo": 35
+    },
+    {
+      "table_name": "substitutes",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "supervisor_profiles",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "teacher_transport_attendance",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "telemetry",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "tracking_points",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "transport_schedules",
+      "total": 6,
+      "demo": 6
+    },
+    {
+      "table_name": "transport_teachers",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "trip_student_logs",
+      "total": 180,
+      "demo": 180
+    },
+    {
+      "table_name": "trips",
+      "total": 60,
+      "demo": 60
+    },
+    {
+      "table_name": "vehicle_document_events",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "vehicle_document_profiles",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "vehicle_document_reminders",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "vehicle_documents",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "vehicle_repairs",
+      "total": 0,
+      "demo": 0
+    },
+    {
+      "table_name": "vehicles",
+      "total": 3,
+      "demo": 3
+    }
+  ],
+  "fullContentAndLedgerVerified": 537,
+  "foreignKeysChecked": 136,
+  "foreignKeyOrphans": 0,
+  "excluded": {
+    "quarantined": 203,
+    "archiveOnly": 9
+  },
+  "privateCounts": {
+    "accounts": 0,
+    "credentials": 0,
+    "private_documents": 0
+  },
+  "originalFilesUnchanged": 7
+}

@@ -1,0 +1,425 @@
+{
+  "projectRef": "loepvqirejlkgsewzzkx",
+  "tlsVerified": true,
+  "tables": [
+    {
+      "schema": "migration_review",
+      "name": "migration_issues",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "migration_review",
+      "name": "migration_runs",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "migration_review",
+      "name": "migration_source_rows",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "activities",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "alert_notes",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "alerts",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "app_users",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "calendar_events",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "complaint_notes",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "complaints",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "daily_report_rows",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "daily_reports",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "document_objects",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "driver_attendance",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "driver_profiles",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "drivers",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "fuel_logs",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "legacy_attendance",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "maintenance_jobs",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "monthly_report_deliveries",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "monthly_report_recipients",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "notices",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "notifications",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "pickup_drop_snapshots",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "pre_trip_checks",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "repair_complaints",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "rfid_taps",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "route_assignment_history",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "route_assignments",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "route_pickup_points",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "route_stops",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "routes",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "school_transport_settings",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "schools",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "student_attendance",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "student_leaves",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "student_transport_events",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "student_transport_periods",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "student_transport_states",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "students",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "substitutes",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "supervisor_profiles",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "teacher_transport_attendance",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "telemetry",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "tracking_points",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "transport_schedules",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "transport_teachers",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "trip_student_logs",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "trips",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "vehicle_document_events",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "vehicle_document_profiles",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "vehicle_document_reminders",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "vehicle_documents",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "vehicle_repairs",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport",
+      "name": "vehicles",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    },
+    {
+      "schema": "transport_credentials",
+      "name": "app_user_credentials",
+      "rls": true,
+      "forced_rls": true,
+      "records": 0
+    }
+  ],
+  "constraints": [
+    {
+      "contype": "c",
+      "count": 91,
+      "validated": true
+    },
+    {
+      "contype": "f",
+      "count": 136,
+      "validated": true
+    },
+    {
+      "contype": "p",
+      "count": 56,
+      "validated": true
+    },
+    {
+      "contype": "u",
+      "count": 18,
+      "validated": true
+    },
+    {
+      "contype": "x",
+      "count": 3,
+      "validated": true
+    }
+  ]
+}

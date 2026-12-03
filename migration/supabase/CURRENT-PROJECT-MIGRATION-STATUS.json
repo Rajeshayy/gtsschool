@@ -1,0 +1,73 @@
+{
+  "target": "loepvqirejlkgsewzzkx",
+  "status": "Approved DEMO import completed and independently verified; application cutover remains pending",
+  "backup": "migration/supabase/backups/source-2026-12-02T08-21-55-392Z",
+  "backupFiles": 7,
+  "backupBytes": 1424366,
+  "sourceArrayCounts": {
+    "repairComplaints": 0,
+    "teachers": 0,
+    "driverAttendance": 0,
+    "studentAttendance": 0,
+    "teacherAttendance": 0,
+    "vehicleRepairs": 0,
+    "vehicles": 4,
+    "vehicleDocuments": 0,
+    "vehicleDocumentEvents": 0,
+    "drivers": 5,
+    "routes": 4,
+    "students": 44,
+    "monthlyTransportMail": 0,
+    "checks": 80,
+    "trips": 80,
+    "leaves": 0,
+    "calendar": 1,
+    "notices": 0,
+    "complaints": 0,
+    "fuel": 4,
+    "jobs": 4,
+    "taps": 0,
+    "telemetry": 0,
+    "substitutes": 0,
+    "reports": 0,
+    "alerts": 0,
+    "pickupDrop": 0,
+    "activities": 15,
+    "notifications": 1,
+    "trackingLogs": 0,
+    "schedules": 8,
+    "attendance": 160,
+    "users": 4
+  },
+  "sourceArrayEntries": 414,
+  "note": "Array totals exclude nested records and singleton objects and are not equivalent to relational row totals.",
+  "hostedTablesCreated": 52,
+  "hostedTablesReused": 0,
+  "rowsImported": 537,
+  "hostedRelationshipsVerified": true,
+  "dryRun": {
+    "candidateDemoInserts": 537,
+    "quarantined": 203,
+    "archiveOnly": 9,
+    "invalid": 0
+  },
+  "blockers": [
+    "Application repository cutover is incomplete; runtime account provisioning and activation require their existing approvals"
+  ],
+  "vercelRequired": [
+    "NEXT_PUBLIC_SUPABASE_URL",
+    "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY",
+    "SESSION_SECRET",
+    "SUPABASE_RUNTIME_DATABASE_URL",
+    "SUPABASE_RUNTIME_DB_CA_FILE",
+    "SUPABASE_RUNTIME_DB_CA_SHA256"
+  ],
+  "deploymentNote": "Runtime role and project configuration must be completed and tested before enabling PostgreSQL. File-based CA configuration needs a deployed PEM asset or a reviewed environment-based alternative.",
+  "actions": "Original data preserved. 537 approved DEMO rows loaded. Application routes and AUTH_MODE unchanged.",
+  "failedImports": 0,
+  "secondRun": {
+    "inserted": 0,
+    "reused": 537
+  },
+  "migrationReport": "CURRENT-DEMO-MIGRATION-REPORT.md"
+}

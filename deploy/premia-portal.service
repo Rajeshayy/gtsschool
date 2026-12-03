@@ -1,0 +1,21 @@
+[Unit]
+Description=Premia Academy portal
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=premia
+Group=premia
+WorkingDirectory=/srv/premia-portal
+EnvironmentFile=/etc/premia-portal/production.env
+Environment=NODE_ENV=production
+ExecStart=/usr/bin/npm start -- --hostname 127.0.0.1 --port 3000
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+UMask=0077
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

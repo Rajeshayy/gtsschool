@@ -1,0 +1,162 @@
+.page {
+  display: grid;
+  gap: 22px;
+  width: min(100%, 1024px);
+  margin-inline: auto;
+  color: var(--ink);
+}
+
+.heading {
+  padding: clamp(20px, 4vw, 34px);
+  border-radius: 18px;
+  background: var(--brand-gradient);
+  color: #fff;
+}
+
+.heading h1 {
+  color: inherit;
+  font-size: clamp(1.5rem, 3vw, 2.15rem);
+  letter-spacing: -.025em;
+}
+
+.page h1, .page h2, .page h3, .page p, .page dl, .page dd {
+  margin: 0;
+}
+
+.form, .record {
+  display: grid;
+  gap: 18px;
+  min-width: 0;
+  padding: clamp(16px, 3vw, 28px);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
+  box-shadow: 0 4px 16px rgb(23 39 71 / 5%);
+}
+
+.busFields {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+}
+
+.field, .busFields label {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  font-weight: 600;
+}
+
+.field input, .field textarea, .busFields input {
+  width: 100%;
+  min-width: 0;
+  font-weight: 400;
+}
+
+.optional {
+  color: var(--muted);
+  font-size: .85em;
+  font-weight: 400;
+}
+
+.dropdown {
+  border: 1px solid var(--line-2);
+  border-radius: 9px;
+  background: var(--surface);
+}
+
+.dropdown summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  padding: 8px 14px;
+  color: var(--ink-2);
+  cursor: pointer;
+  list-style: none;
+}
+
+.dropdown summary::-webkit-details-marker { display: none; }
+
+.dropdown summary::after {
+  content: "";
+  flex: none;
+  width: 7px;
+  height: 7px;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.dropdown[open] summary::after { transform: rotate(225deg); }
+
+.dropdown summary:focus-visible {
+  outline: 2px solid var(--pri);
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+
+.options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 175px), 1fr));
+  gap: 6px;
+  min-width: 0;
+  margin: 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+  padding: 10px;
+}
+
+.options label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 6px 8px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.options label:hover, .options label:has(:checked) { background: var(--pri-soft); }
+.options input { width: 16px; height: 16px; margin: 0; accent-color: var(--pri); }
+
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tags span, .busNumber {
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--pri-soft);
+  color: #30497e;
+  font-size: .85em;
+  font-weight: 600;
+}
+
+.battery, .upload {
+  display: grid;
+  gap: 6px;
+  padding: 14px;
+  border-radius: 10px;
+  background: var(--sunk);
+}
+
+.battery { border-inline-start: 3px solid var(--pri); }
+.battery input { max-width: 320px; }
+.upload { border: 1px dashed var(--line-2); }
+.upload p { font-size: .9em; }
+
+.actions, .recordHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.recordHeader { justify-content: space-between; }
+.records { display: grid; gap: 12px; }
+.record { gap: 12px; overflow-wrap: anywhere; }
+.recordDetails { display: grid; gap: 10px; }
+.recordDetails dt { color: var(--muted); font-weight: 600; font-size: .875em; }
+.notes { white-space: pre-wrap; }
+.error { color: var(--bad); }
+.success { color: var(--ok); }
+.empty { padding: 18px; border: 1px dashed var(--line-2); border-radius: 12px; color: var(--muted); }

@@ -1,0 +1,3238 @@
+{
+  "projectRef": "loepvqirejlkgsewzzkx",
+  "configured": {
+    "authMode": "local",
+    "dataStore": "local",
+    "accountStore": "local"
+  },
+  "primaryStore": "data/premia.json",
+  "browserPersistentStorageFound": [],
+  "apiRouteCount": 85,
+  "apiFilesWithDirectJsonCalls": 66,
+  "routes": [
+    {
+      "file": "app/api/vehicles/[id]/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PUT",
+        "DELETE"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 15
+        },
+        {
+          "helper": "readDb",
+          "line": 27
+        },
+        {
+          "helper": "mutateDb",
+          "line": 35
+        },
+        {
+          "helper": "mutateDb",
+          "line": 101
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/vehicles/[id]/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/vehicles/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 15
+        },
+        {
+          "helper": "mutateDb",
+          "line": 51
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/vehicles/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/vehicle-repairs/route.ts",
+      "methods": [
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 21
+        },
+        {
+          "helper": "mutateDb",
+          "line": 112
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/vehicle-repairs/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/vehicle-documents/[id]/route.ts",
+      "methods": [
+        "GET",
+        "PUT",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 15
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/vehicle-documents/[id]/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts",
+        "lib/transport/vehicle-document-store.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/vehicle-documents/[id]/files/[documentId]/route.ts",
+      "methods": [
+        "GET",
+        "PATCH"
+      ],
+      "directJsonCalls": [],
+      "persistenceDependencies": [
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts",
+        "lib/transport/vehicle-document-store.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/vehicle-documents/route.ts",
+      "methods": [
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 13
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/vehicle-documents/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts",
+        "lib/transport/vehicle-document-store.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/parent/link/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 24
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/parent/link/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/vehicle-documents/reminders/route.ts",
+      "methods": [
+        "POST"
+      ],
+      "directJsonCalls": [],
+      "persistenceDependencies": [
+        "lib/db/index.ts",
+        "lib/transport/vehicle-document-reminders.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/notifications/route.ts",
+      "methods": [
+        "GET",
+        "PATCH"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 9
+        },
+        {
+          "helper": "mutateDb",
+          "line": 19
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/notifications/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/vehicle-documents/export/route.ts",
+      "methods": [
+        "GET"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 19
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/vehicle-documents/export/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts",
+        "lib/transport/vehicle-document-store.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/notices/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST",
+        "PATCH"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 24
+        },
+        {
+          "helper": "mutateDb",
+          "line": 54
+        },
+        {
+          "helper": "mutateDb",
+          "line": 66
+        },
+        {
+          "helper": "mutateDb",
+          "line": 81
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/notices/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/logout/route.ts",
+      "methods": [
+        "POST",
+        "GET",
+        "OPTIONS"
+      ],
+      "directJsonCalls": [],
+      "persistenceDependencies": [],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "No business-data store detected by static import tracing",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/checks/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 41
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/checks/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/vehicle-documents/alerts/route.ts",
+      "methods": [
+        "GET"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 11
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/vehicle-documents/alerts/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/login/route.ts",
+      "methods": [
+        "POST",
+        "OPTIONS"
+      ],
+      "directJsonCalls": [],
+      "persistenceDependencies": [
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/calendar/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST",
+        "DELETE"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 27
+        },
+        {
+          "helper": "mutateDb",
+          "line": 74
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/calendar/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/allocation/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 21
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/allocation/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/auth/register/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "directJsonCalls": [],
+      "persistenceDependencies": [
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/auth/me/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET"
+      ],
+      "directJsonCalls": [],
+      "persistenceDependencies": [
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/auth/logout/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST",
+        "GET"
+      ],
+      "directJsonCalls": [],
+      "persistenceDependencies": [],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "No business-data store detected by static import tracing",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/auth/login/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "directJsonCalls": [],
+      "persistenceDependencies": [
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/ai/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 40
+        },
+        {
+          "helper": "mutateDb",
+          "line": 66
+        },
+        {
+          "helper": "mutateDb",
+          "line": 88
+        },
+        {
+          "helper": "readDb",
+          "line": 141
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/ai/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/users/[id]/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PUT",
+        "DELETE"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 65
+        },
+        {
+          "helper": "mutateDb",
+          "line": 151
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/users/[id]/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/users/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [],
+      "persistenceDependencies": [
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/routes/[id]/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PUT",
+        "DELETE"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 17
+        },
+        {
+          "helper": "mutateDb",
+          "line": 29
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/routes/[id]/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/routes/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 16
+        },
+        {
+          "helper": "mutateDb",
+          "line": 47
+        },
+        {
+          "helper": "mutateDb",
+          "line": 66
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/routes/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/register/route.ts",
+      "methods": [
+        "POST",
+        "OPTIONS"
+      ],
+      "directJsonCalls": [],
+      "persistenceDependencies": [
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/substitute/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 27
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/substitute/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/people/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "POST",
+        "PATCH"
+      ],
+      "directJsonCalls": [],
+      "persistenceDependencies": [
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/admin/trips/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "POST",
+        "PUT",
+        "DELETE"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 14
+        },
+        {
+          "helper": "mutateDb",
+          "line": 75
+        },
+        {
+          "helper": "mutateDb",
+          "line": 123
+        },
+        {
+          "helper": "mutateDb",
+          "line": 162
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/admin/trips/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/leaves/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST",
+        "DELETE"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 30
+        },
+        {
+          "helper": "mutateDb",
+          "line": 69
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/leaves/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/attendance/[personType]/[id]/route.ts",
+      "methods": [
+        "GET"
+      ],
+      "directJsonCalls": [],
+      "persistenceDependencies": [
+        "lib/attendance/store.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/attendance-workspace.ts",
+        "lib/db/index.ts",
+        "lib/db/student-workspace.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": true,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/admin/tracking/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 14
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/admin/tracking/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/trips/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 29
+        },
+        {
+          "helper": "mutateDb",
+          "line": 119
+        },
+        {
+          "helper": "mutateDb",
+          "line": 183
+        },
+        {
+          "helper": "mutateDb",
+          "line": 268
+        },
+        {
+          "helper": "mutateDb",
+          "line": 295
+        },
+        {
+          "helper": "mutateDb",
+          "line": 322
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/trips/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/admin/settings/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PATCH",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 16
+        },
+        {
+          "helper": "mutateDb",
+          "line": 45
+        },
+        {
+          "helper": "mutateDb",
+          "line": 138
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/admin/settings/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/rfid/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST",
+        "PATCH"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 24
+        },
+        {
+          "helper": "mutateDb",
+          "line": 193
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/rfid/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/admin/reports/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 14
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/admin/reports/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/drivers/[id]/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PUT",
+        "DELETE"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 16
+        },
+        {
+          "helper": "mutateDb",
+          "line": 32
+        },
+        {
+          "helper": "mutateDb",
+          "line": 103
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/drivers/[id]/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/drivers/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 16
+        },
+        {
+          "helper": "mutateDb",
+          "line": 54
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/drivers/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/parents/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 19
+        },
+        {
+          "helper": "mutateDb",
+          "line": 68
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/parents/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/attendance/management/route.ts",
+      "methods": [
+        "GET",
+        "POST",
+        "DELETE"
+      ],
+      "directJsonCalls": [],
+      "persistenceDependencies": [
+        "lib/attendance/store.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/attendance-workspace.ts",
+        "lib/db/index.ts",
+        "lib/db/student-workspace.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": true,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/admin/notifications/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PATCH"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 14
+        },
+        {
+          "helper": "mutateDb",
+          "line": 50
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/admin/notifications/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/portal/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 18
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/portal/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/parents/[id]/route.ts",
+      "methods": [
+        "OPTIONS",
+        "PUT"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 17
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/parents/[id]/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/students/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "POST",
+        "PATCH"
+      ],
+      "directJsonCalls": [],
+      "persistenceDependencies": [
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts",
+        "lib/db/student-workspace.ts"
+      ],
+      "studentRepository": true,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/external-transport/students/route.ts",
+      "methods": [
+        "GET"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 20
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/external-transport/students/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/fleet/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST",
+        "PATCH"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 32
+        },
+        {
+          "helper": "mutateDb",
+          "line": 65
+        },
+        {
+          "helper": "mutateDb",
+          "line": 105
+        },
+        {
+          "helper": "mutateDb",
+          "line": 148
+        },
+        {
+          "helper": "mutateDb",
+          "line": 182
+        },
+        {
+          "helper": "mutateDb",
+          "line": 199
+        },
+        {
+          "helper": "mutateDb",
+          "line": 226
+        },
+        {
+          "helper": "mutateDb",
+          "line": 258
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/fleet/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/students/[id]/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PUT",
+        "DELETE"
+      ],
+      "directJsonCalls": [],
+      "persistenceDependencies": [
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts",
+        "lib/db/student-workspace.ts"
+      ],
+      "studentRepository": true,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/students/bulk/route.ts",
+      "methods": [
+        "POST",
+        "GET"
+      ],
+      "directJsonCalls": [],
+      "persistenceDependencies": [
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts",
+        "lib/db/student-workspace.ts"
+      ],
+      "studentRepository": true,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/admin/monthly-transport-reports/route.ts",
+      "methods": [
+        "GET",
+        "PUT",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 12
+        },
+        {
+          "helper": "mutateDb",
+          "line": 30
+        },
+        {
+          "helper": "readDb",
+          "line": 41
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/admin/monthly-transport-reports/route.ts",
+        "lib/attendance/store.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts",
+        "lib/transport/monthly-transport-report.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/admin/monthly-transport-reports/run/route.ts",
+      "methods": [
+        "POST"
+      ],
+      "directJsonCalls": [],
+      "persistenceDependencies": [
+        "lib/attendance/store.ts",
+        "lib/db/index.ts",
+        "lib/transport/monthly-transport-report.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/reports/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 21
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/reports/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/driver/me/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PUT"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 14
+        },
+        {
+          "helper": "mutateDb",
+          "line": 94
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/driver/me/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/driver-documents/[id]/route.ts",
+      "methods": [
+        "POST",
+        "GET"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 17
+        },
+        {
+          "helper": "mutateDb",
+          "line": 42
+        },
+        {
+          "helper": "readDb",
+          "line": 71
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/driver-documents/[id]/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/repair-complaints/route.ts",
+      "methods": [
+        "GET",
+        "POST",
+        "PATCH"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 22
+        },
+        {
+          "helper": "mutateDb",
+          "line": 52
+        },
+        {
+          "helper": "mutateDb",
+          "line": 68
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/repair-complaints/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/settings/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PATCH"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 13
+        },
+        {
+          "helper": "mutateDb",
+          "line": 22
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/settings/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/student-routes/route.ts",
+      "methods": [
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 11
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/student-routes/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/admin/dashboard/route.ts",
+      "methods": [
+        "GET"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 8
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/admin/dashboard/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/complaints/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST",
+        "PATCH"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 39
+        },
+        {
+          "helper": "mutateDb",
+          "line": 83
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/complaints/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/driver/bus/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 18
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/driver/bus/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/tracking/location/route.ts",
+      "methods": [
+        "OPTIONS",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 53
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/tracking/location/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/tracking/buses/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 19
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/tracking/buses/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/routes/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 16
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/transport/routes/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/student-routes/[id]/pickups/route.ts",
+      "methods": [
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 21
+        },
+        {
+          "helper": "readDb",
+          "line": 38
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/student-routes/[id]/pickups/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/routes/[id]/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PUT",
+        "DELETE"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 29
+        },
+        {
+          "helper": "mutateDb",
+          "line": 50
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/transport/routes/[id]/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/tracking/bus/[id]/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 23
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/tracking/bus/[id]/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/settings/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PATCH",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 19
+        },
+        {
+          "helper": "mutateDb",
+          "line": 40
+        },
+        {
+          "helper": "mutateDb",
+          "line": 134
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/transport/settings/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/notifications/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PATCH"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 19
+        },
+        {
+          "helper": "mutateDb",
+          "line": 40
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/transport/notifications/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/students/[id]/route.ts",
+      "methods": [
+        "OPTIONS",
+        "PUT"
+      ],
+      "directJsonCalls": [],
+      "persistenceDependencies": [
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts",
+        "lib/db/student-workspace.ts"
+      ],
+      "studentRepository": true,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/students/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [],
+      "persistenceDependencies": [
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts",
+        "lib/db/student-workspace.ts"
+      ],
+      "studentRepository": true,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/trips/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 40
+        },
+        {
+          "helper": "mutateDb",
+          "line": 86
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/transport/trips/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/trips/[id]/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PUT",
+        "DELETE"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 37
+        },
+        {
+          "helper": "mutateDb",
+          "line": 64
+        },
+        {
+          "helper": "mutateDb",
+          "line": 167
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/transport/trips/[id]/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/dashboard/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 26
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/transport/dashboard/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/operations-calendar/route.ts",
+      "methods": [
+        "GET"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 20
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/transport/operations-calendar/route.ts",
+        "lib/attendance/store.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/reports/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 21
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/transport/reports/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/operations-calendar/students/[id]/route.ts",
+      "methods": [
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 18
+        },
+        {
+          "helper": "mutateDb",
+          "line": 50
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/transport/operations-calendar/students/[id]/route.ts",
+        "lib/attendance/store.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/drivers/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 36
+        },
+        {
+          "helper": "mutateDb",
+          "line": 108
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/transport/drivers/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/drivers/[id]/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PUT",
+        "DELETE"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 42
+        },
+        {
+          "helper": "mutateDb",
+          "line": 72
+        },
+        {
+          "helper": "mutateDb",
+          "line": 250
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/transport/drivers/[id]/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/external-users/route.ts",
+      "methods": [
+        "GET",
+        "POST",
+        "PATCH"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 40
+        },
+        {
+          "helper": "mutateDb",
+          "line": 168
+        },
+        {
+          "helper": "mutateDb",
+          "line": 205
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/transport/external-users/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/buses/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 33
+        },
+        {
+          "helper": "mutateDb",
+          "line": 81
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/transport/buses/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/alerts/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PATCH"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 15
+        },
+        {
+          "helper": "mutateDb",
+          "line": 55
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/transport/alerts/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/schedule/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "POST"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 22
+        },
+        {
+          "helper": "mutateDb",
+          "line": 70
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/transport/schedule/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/buses/[id]/route.ts",
+      "methods": [
+        "OPTIONS",
+        "GET",
+        "PUT",
+        "DELETE"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 35
+        },
+        {
+          "helper": "readDb",
+          "line": 68
+        },
+        {
+          "helper": "mutateDb",
+          "line": 77
+        },
+        {
+          "helper": "mutateDb",
+          "line": 188
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/transport/buses/[id]/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/schedule/[id]/route.ts",
+      "methods": [
+        "OPTIONS",
+        "PUT",
+        "DELETE"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "mutateDb",
+          "line": 21
+        },
+        {
+          "helper": "mutateDb",
+          "line": 56
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/transport/schedule/[id]/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    },
+    {
+      "file": "app/api/transport/external-users/[id]/documents/route.ts",
+      "methods": [
+        "GET"
+      ],
+      "directJsonCalls": [
+        {
+          "helper": "readDb",
+          "line": 12
+        }
+      ],
+      "persistenceDependencies": [
+        "app/api/transport/external-users/[id]/documents/route.ts",
+        "lib/auth/accounts.ts",
+        "lib/db/index.ts"
+      ],
+      "studentRepository": false,
+      "attendanceRepository": false,
+      "currentStorage": "JSON path remains active with current flags",
+      "completion": "Pending full hosted CRUD and frontend acceptance"
+    }
+  ],
+  "helpers": [
+    {
+      "file": "lib/transport/vehicle-document-store.ts",
+      "calls": [
+        {
+          "helper": "mutateDb",
+          "line": 83
+        },
+        {
+          "helper": "readDb",
+          "line": 157
+        },
+        {
+          "helper": "mutateDb",
+          "line": 183
+        },
+        {
+          "helper": "readDb",
+          "line": 211
+        },
+        {
+          "helper": "mutateDb",
+          "line": 225
+        }
+      ]
+    },
+    {
+      "file": "lib/transport/vehicle-document-reminders.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 20
+        },
+        {
+          "helper": "readDb",
+          "line": 35
+        },
+        {
+          "helper": "mutateDb",
+          "line": 58
+        }
+      ]
+    },
+    {
+      "file": "lib/transport/supervisor.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 16
+        }
+      ]
+    },
+    {
+      "file": "lib/transport/monthly-transport-report.ts",
+      "calls": [
+        {
+          "helper": "mutateDb",
+          "line": 167
+        },
+        {
+          "helper": "mutateDb",
+          "line": 215
+        },
+        {
+          "helper": "readDb",
+          "line": 238
+        }
+      ]
+    },
+    {
+      "file": "lib/auth/accounts.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 35
+        }
+      ]
+    },
+    {
+      "file": "lib/attendance/store.ts",
+      "calls": [
+        {
+          "helper": "mutateDb",
+          "line": 179
+        },
+        {
+          "helper": "mutateDb",
+          "line": 183
+        }
+      ]
+    },
+    {
+      "file": "lib/db/student-workspace.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 130
+        },
+        {
+          "helper": "mutateDb",
+          "line": 137
+        }
+      ]
+    },
+    {
+      "file": "lib/db/index.ts",
+      "calls": [
+        {
+          "helper": "writeDb",
+          "line": 42
+        },
+        {
+          "helper": "writeDb",
+          "line": 62
+        },
+        {
+          "helper": "readDb",
+          "line": 89
+        },
+        {
+          "helper": "writeDb",
+          "line": 93
+        },
+        {
+          "helper": "readDb",
+          "line": 125
+        },
+        {
+          "helper": "readDb",
+          "line": 130
+        },
+        {
+          "helper": "readDb",
+          "line": 135
+        },
+        {
+          "helper": "mutateDb",
+          "line": 149
+        },
+        {
+          "helper": "mutateDb",
+          "line": 182
+        },
+        {
+          "helper": "readDb",
+          "line": 201
+        },
+        {
+          "helper": "readDb",
+          "line": 214
+        },
+        {
+          "helper": "readDb",
+          "line": 304
+        }
+      ]
+    },
+    {
+      "file": "lib/db/attendance-workspace.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 68
+        },
+        {
+          "helper": "mutateDb",
+          "line": 75
+        }
+      ]
+    },
+    {
+      "file": "app/(app)/today/page.tsx",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 8
+        }
+      ]
+    },
+    {
+      "file": "app/(app)/layout.tsx",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 28
+        }
+      ]
+    },
+    {
+      "file": "app/(app)/settings/page.tsx",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 18
+        }
+      ]
+    },
+    {
+      "file": "app/(app)/people/page.tsx",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "file": "app/api/vehicles/[id]/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 15
+        },
+        {
+          "helper": "readDb",
+          "line": 27
+        },
+        {
+          "helper": "mutateDb",
+          "line": 35
+        },
+        {
+          "helper": "mutateDb",
+          "line": 101
+        }
+      ]
+    },
+    {
+      "file": "app/api/vehicles/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 15
+        },
+        {
+          "helper": "mutateDb",
+          "line": 51
+        }
+      ]
+    },
+    {
+      "file": "app/(app)/insights/page.tsx",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "file": "app/api/vehicle-repairs/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 21
+        },
+        {
+          "helper": "mutateDb",
+          "line": 112
+        }
+      ]
+    },
+    {
+      "file": "app/(app)/checks/page.tsx",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "file": "app/api/vehicle-documents/[id]/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 15
+        }
+      ]
+    },
+    {
+      "file": "app/api/vehicle-documents/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 13
+        }
+      ]
+    },
+    {
+      "file": "app/api/parent/link/route.ts",
+      "calls": [
+        {
+          "helper": "mutateDb",
+          "line": 24
+        }
+      ]
+    },
+    {
+      "file": "app/transport/layout.tsx",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "file": "app/api/notifications/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 9
+        },
+        {
+          "helper": "mutateDb",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "file": "app/api/vehicle-documents/export/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "file": "app/api/notices/route.ts",
+      "calls": [
+        {
+          "helper": "mutateDb",
+          "line": 24
+        },
+        {
+          "helper": "mutateDb",
+          "line": 54
+        },
+        {
+          "helper": "mutateDb",
+          "line": 66
+        },
+        {
+          "helper": "mutateDb",
+          "line": 81
+        }
+      ]
+    },
+    {
+      "file": "app/api/checks/route.ts",
+      "calls": [
+        {
+          "helper": "mutateDb",
+          "line": 41
+        }
+      ]
+    },
+    {
+      "file": "app/admin/layout.tsx",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 18
+        }
+      ]
+    },
+    {
+      "file": "app/api/vehicle-documents/alerts/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 11
+        }
+      ]
+    },
+    {
+      "file": "app/api/calendar/route.ts",
+      "calls": [
+        {
+          "helper": "mutateDb",
+          "line": 27
+        },
+        {
+          "helper": "mutateDb",
+          "line": 74
+        }
+      ]
+    },
+    {
+      "file": "app/api/allocation/route.ts",
+      "calls": [
+        {
+          "helper": "mutateDb",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "file": "app/api/ai/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 40
+        },
+        {
+          "helper": "mutateDb",
+          "line": 66
+        },
+        {
+          "helper": "mutateDb",
+          "line": 88
+        },
+        {
+          "helper": "readDb",
+          "line": 141
+        }
+      ]
+    },
+    {
+      "file": "app/api/users/[id]/route.ts",
+      "calls": [
+        {
+          "helper": "mutateDb",
+          "line": 65
+        },
+        {
+          "helper": "mutateDb",
+          "line": 151
+        }
+      ]
+    },
+    {
+      "file": "app/api/routes/[id]/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 17
+        },
+        {
+          "helper": "mutateDb",
+          "line": 29
+        }
+      ]
+    },
+    {
+      "file": "app/api/routes/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 16
+        },
+        {
+          "helper": "mutateDb",
+          "line": 47
+        },
+        {
+          "helper": "mutateDb",
+          "line": 66
+        }
+      ]
+    },
+    {
+      "file": "app/api/substitute/route.ts",
+      "calls": [
+        {
+          "helper": "mutateDb",
+          "line": 27
+        }
+      ]
+    },
+    {
+      "file": "app/api/admin/trips/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 14
+        },
+        {
+          "helper": "mutateDb",
+          "line": 75
+        },
+        {
+          "helper": "mutateDb",
+          "line": 123
+        },
+        {
+          "helper": "mutateDb",
+          "line": 162
+        }
+      ]
+    },
+    {
+      "file": "app/api/leaves/route.ts",
+      "calls": [
+        {
+          "helper": "mutateDb",
+          "line": 30
+        },
+        {
+          "helper": "mutateDb",
+          "line": 69
+        }
+      ]
+    },
+    {
+      "file": "app/api/admin/tracking/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 14
+        }
+      ]
+    },
+    {
+      "file": "app/api/trips/route.ts",
+      "calls": [
+        {
+          "helper": "mutateDb",
+          "line": 29
+        },
+        {
+          "helper": "mutateDb",
+          "line": 119
+        },
+        {
+          "helper": "mutateDb",
+          "line": 183
+        },
+        {
+          "helper": "mutateDb",
+          "line": 268
+        },
+        {
+          "helper": "mutateDb",
+          "line": 295
+        },
+        {
+          "helper": "mutateDb",
+          "line": 322
+        }
+      ]
+    },
+    {
+      "file": "app/api/admin/settings/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 16
+        },
+        {
+          "helper": "mutateDb",
+          "line": 45
+        },
+        {
+          "helper": "mutateDb",
+          "line": 138
+        }
+      ]
+    },
+    {
+      "file": "app/api/rfid/route.ts",
+      "calls": [
+        {
+          "helper": "mutateDb",
+          "line": 24
+        },
+        {
+          "helper": "mutateDb",
+          "line": 193
+        }
+      ]
+    },
+    {
+      "file": "app/api/admin/reports/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 14
+        }
+      ]
+    },
+    {
+      "file": "app/api/drivers/[id]/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 16
+        },
+        {
+          "helper": "mutateDb",
+          "line": 32
+        },
+        {
+          "helper": "mutateDb",
+          "line": 103
+        }
+      ]
+    },
+    {
+      "file": "app/api/drivers/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 16
+        },
+        {
+          "helper": "mutateDb",
+          "line": 54
+        }
+      ]
+    },
+    {
+      "file": "app/api/parents/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 19
+        },
+        {
+          "helper": "mutateDb",
+          "line": 68
+        }
+      ]
+    },
+    {
+      "file": "app/api/admin/notifications/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 14
+        },
+        {
+          "helper": "mutateDb",
+          "line": 50
+        }
+      ]
+    },
+    {
+      "file": "app/api/portal/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 18
+        }
+      ]
+    },
+    {
+      "file": "app/api/parents/[id]/route.ts",
+      "calls": [
+        {
+          "helper": "mutateDb",
+          "line": 17
+        }
+      ]
+    },
+    {
+      "file": "app/api/external-transport/students/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 20
+        }
+      ]
+    },
+    {
+      "file": "app/api/fleet/route.ts",
+      "calls": [
+        {
+          "helper": "mutateDb",
+          "line": 32
+        },
+        {
+          "helper": "mutateDb",
+          "line": 65
+        },
+        {
+          "helper": "mutateDb",
+          "line": 105
+        },
+        {
+          "helper": "mutateDb",
+          "line": 148
+        },
+        {
+          "helper": "mutateDb",
+          "line": 182
+        },
+        {
+          "helper": "mutateDb",
+          "line": 199
+        },
+        {
+          "helper": "mutateDb",
+          "line": 226
+        },
+        {
+          "helper": "mutateDb",
+          "line": 258
+        }
+      ]
+    },
+    {
+      "file": "app/api/admin/monthly-transport-reports/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 12
+        },
+        {
+          "helper": "mutateDb",
+          "line": 30
+        },
+        {
+          "helper": "readDb",
+          "line": 41
+        }
+      ]
+    },
+    {
+      "file": "app/api/reports/route.ts",
+      "calls": [
+        {
+          "helper": "mutateDb",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "file": "app/api/driver/me/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 14
+        },
+        {
+          "helper": "mutateDb",
+          "line": 94
+        }
+      ]
+    },
+    {
+      "file": "app/api/driver-documents/[id]/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 17
+        },
+        {
+          "helper": "mutateDb",
+          "line": 42
+        },
+        {
+          "helper": "readDb",
+          "line": 71
+        }
+      ]
+    },
+    {
+      "file": "app/api/repair-complaints/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 22
+        },
+        {
+          "helper": "mutateDb",
+          "line": 52
+        },
+        {
+          "helper": "mutateDb",
+          "line": 68
+        }
+      ]
+    },
+    {
+      "file": "app/api/settings/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 13
+        },
+        {
+          "helper": "mutateDb",
+          "line": 22
+        }
+      ]
+    },
+    {
+      "file": "app/api/student-routes/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 11
+        }
+      ]
+    },
+    {
+      "file": "app/api/admin/dashboard/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 8
+        }
+      ]
+    },
+    {
+      "file": "app/api/complaints/route.ts",
+      "calls": [
+        {
+          "helper": "mutateDb",
+          "line": 39
+        },
+        {
+          "helper": "mutateDb",
+          "line": 83
+        }
+      ]
+    },
+    {
+      "file": "app/api/driver/bus/route.ts",
+      "calls": [
+        {
+          "helper": "mutateDb",
+          "line": 18
+        }
+      ]
+    },
+    {
+      "file": "app/api/tracking/location/route.ts",
+      "calls": [
+        {
+          "helper": "mutateDb",
+          "line": 53
+        }
+      ]
+    },
+    {
+      "file": "app/api/tracking/buses/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "file": "app/api/transport/routes/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 16
+        }
+      ]
+    },
+    {
+      "file": "app/api/student-routes/[id]/pickups/route.ts",
+      "calls": [
+        {
+          "helper": "mutateDb",
+          "line": 21
+        },
+        {
+          "helper": "readDb",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "file": "app/api/transport/routes/[id]/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 29
+        },
+        {
+          "helper": "mutateDb",
+          "line": 50
+        }
+      ]
+    },
+    {
+      "file": "app/api/tracking/bus/[id]/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 23
+        }
+      ]
+    },
+    {
+      "file": "app/api/transport/settings/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 19
+        },
+        {
+          "helper": "mutateDb",
+          "line": 40
+        },
+        {
+          "helper": "mutateDb",
+          "line": 134
+        }
+      ]
+    },
+    {
+      "file": "app/api/transport/notifications/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 19
+        },
+        {
+          "helper": "mutateDb",
+          "line": 40
+        }
+      ]
+    },
+    {
+      "file": "app/api/transport/trips/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 40
+        },
+        {
+          "helper": "mutateDb",
+          "line": 86
+        }
+      ]
+    },
+    {
+      "file": "app/api/transport/trips/[id]/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 37
+        },
+        {
+          "helper": "mutateDb",
+          "line": 64
+        },
+        {
+          "helper": "mutateDb",
+          "line": 167
+        }
+      ]
+    },
+    {
+      "file": "app/api/transport/dashboard/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 26
+        }
+      ]
+    },
+    {
+      "file": "app/api/transport/operations-calendar/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 20
+        }
+      ]
+    },
+    {
+      "file": "app/api/transport/reports/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "file": "app/api/transport/operations-calendar/students/[id]/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 18
+        },
+        {
+          "helper": "mutateDb",
+          "line": 50
+        }
+      ]
+    },
+    {
+      "file": "app/api/transport/drivers/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 36
+        },
+        {
+          "helper": "mutateDb",
+          "line": 108
+        }
+      ]
+    },
+    {
+      "file": "app/api/transport/drivers/[id]/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 42
+        },
+        {
+          "helper": "mutateDb",
+          "line": 72
+        },
+        {
+          "helper": "mutateDb",
+          "line": 250
+        }
+      ]
+    },
+    {
+      "file": "app/api/transport/external-users/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 40
+        },
+        {
+          "helper": "mutateDb",
+          "line": 168
+        },
+        {
+          "helper": "mutateDb",
+          "line": 205
+        }
+      ]
+    },
+    {
+      "file": "app/api/transport/buses/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 33
+        },
+        {
+          "helper": "mutateDb",
+          "line": 81
+        }
+      ]
+    },
+    {
+      "file": "app/api/transport/alerts/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 15
+        },
+        {
+          "helper": "mutateDb",
+          "line": 55
+        }
+      ]
+    },
+    {
+      "file": "app/api/transport/schedule/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 22
+        },
+        {
+          "helper": "mutateDb",
+          "line": 70
+        }
+      ]
+    },
+    {
+      "file": "app/api/transport/buses/[id]/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 35
+        },
+        {
+          "helper": "readDb",
+          "line": 68
+        },
+        {
+          "helper": "mutateDb",
+          "line": 77
+        },
+        {
+          "helper": "mutateDb",
+          "line": 188
+        }
+      ]
+    },
+    {
+      "file": "app/api/transport/schedule/[id]/route.ts",
+      "calls": [
+        {
+          "helper": "mutateDb",
+          "line": 21
+        },
+        {
+          "helper": "mutateDb",
+          "line": 56
+        }
+      ]
+    },
+    {
+      "file": "app/api/transport/external-users/[id]/documents/route.ts",
+      "calls": [
+        {
+          "helper": "readDb",
+          "line": 12
+        }
+      ]
+    }
+  ]
+}

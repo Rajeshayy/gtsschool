@@ -1,0 +1,96 @@
+.filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+}
+
+.filters label,
+.field {
+  display: grid;
+  align-content: start;
+  gap: 5px;
+}
+
+.filters select,
+.filters input,
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+}
+
+.table :global(th),
+.table :global(td) {
+  min-width: 126px;
+}
+
+.table :global(td) {
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+  max-width: 270px;
+}
+
+.table :global(th:first-child),
+.table :global(td:first-child) {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: var(--surface, #fff);
+}
+
+.summaryButton {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  border-radius: 12px;
+}
+
+.summaryButton[aria-pressed="true"] {
+  outline: 2px solid #4863aa;
+  outline-offset: 2px;
+}
+
+.sections {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 12px 20px;
+}
+
+.details dt {
+  color: var(--muted, #5e6368);
+  font-size: 13px;
+}
+
+.details dd {
+  margin: 4px 0 0;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+
+.document {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid #e3e8f0;
+}
+
+.documentName {
+  overflow-wrap: anywhere;
+}
+
+.toolbar {
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.error {
+  color: #991b1b;
+}

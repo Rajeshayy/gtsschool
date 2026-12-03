@@ -1,0 +1,16 @@
+.external-person-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  font-size: 13px;
+}
+.external-person-form input,
+.external-person-form select,
+.external-person-form textarea {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+.external-person-form h3 { margin: 12px 0 2px; font-size: 15px; }
+.external-person-form input[type="file"] { font-size: 12px; }

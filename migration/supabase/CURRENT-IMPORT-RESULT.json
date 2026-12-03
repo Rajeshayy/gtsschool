@@ -1,0 +1,14 @@
+{
+  "projectRef": "loepvqirejlkgsewzzkx",
+  "imported": 0,
+  "reused": 537,
+  "runId": "demo-a4c14cd60208b0abf531356512de840d19342b9cdf7e8785438e5334c75c811c",
+  "planSha256": "a4c14cd60208b0abf531356512de840d19342b9cdf7e8785438e5334c75c811c",
+  "excluded": {
+    "valid_demo": 538,
+    "quarantined": 203,
+    "archive_only": 9,
+    "invalid": 0
+  },
+  "completedAt": "2026-12-02T09:53:31.459Z"
+}

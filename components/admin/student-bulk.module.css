@@ -1,0 +1,73 @@
+.dialog.dialog {
+  width: min(1160px, 100%);
+  max-height: 90vh;
+  padding: 0;
+  overflow: auto;
+}
+
+.header, .footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.header {
+  padding: 16px 20px;
+  background: #edf4ff;
+  border-bottom: 1px solid #dbe7f7;
+  color: #214d94;
+}
+
+.header h3, .body h4, .body p {
+  margin: 0;
+}
+
+.body {
+  display: grid;
+  gap: 14px;
+  padding: 18px 20px;
+}
+
+.upload {
+  display: grid;
+  justify-items: start;
+  gap: 10px;
+  padding: 14px;
+  border: 1px solid #dbe7f7;
+  border-radius: 10px;
+  background: #f7faff;
+}
+
+.checkbox {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.preview input:not([type="checkbox"]), .preview select {
+  box-sizing: border-box;
+  min-width: 92px;
+  width: 100%;
+  padding: 6px;
+  border: 1px solid #cbd8ec;
+  border-radius: 6px;
+}
+
+.preview small, .preview label {
+  display: block;
+  margin-top: 4px;
+}
+
+.error, .rowErrors {
+  color: #991b1b;
+}
+
+.rowErrors, .warning {
+  margin: 0;
+  padding-inline-start: 20px;
+}
+
+.footer {
+  justify-content: flex-end;
+}

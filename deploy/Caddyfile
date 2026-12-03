@@ -1,0 +1,13 @@
+portal.example.org {
+    # Replace the documentation addresses with the actual school VPN ranges.
+    @outsideSchool not remote_ip 192.0.2.0/24
+    respond @outsideSchool 403
+
+    @restrictedOnboarding {
+        path /register /register/ /api/register /api/register/ /api/auth/register /api/auth/register/ /api/parent/link /api/parent/link/
+        not remote_ip 192.0.2.10/32
+    }
+    respond @restrictedOnboarding 403
+
+    reverse_proxy 127.0.0.1:3000
+}
