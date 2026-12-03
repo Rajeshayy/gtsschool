@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "env": {
+    "NEXT_PUBLIC_SUPABASE_URL": "https://tnhmhutsfnyczymmpqsj.supabase.co",
+    "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY": "sb_publishable__U4BgmcNk6q9_Z36hz5H-g_gx8ZPM67",
+    "AUTH_MODE": "local",
+    "PREMIA_ACCOUNT_STORE": "supabase",
+    "PREMIA_DATA_STORE": "supabase"
+  }
+}

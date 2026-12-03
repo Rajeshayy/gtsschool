@@ -144,8 +144,15 @@ export async function POST(req: NextRequest) {
     });
 
     return withCors(res, req);
-  } catch {
-    console.error("Login account lookup failed.");
+  } catch (error) {
+    const message = error instanceof Error ? error.message : "";
+    const reason = message.includes("Configure School_project") ? "Missing or incorrect NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SECRET_KEY" :
+      message.includes("Invalid API key") ? "SUPABASE_SECRET_KEY is invalid for School_project" :
+      message.includes("SESSION_SECRET") ? "SESSION_SECRET must be a unique value of at least 32 characters" :
+      message.includes("runtime database configuration") ? "Use PREMIA_ACCOUNT_STORE=supabase; the legacy postgres configuration is not supported for School_project" :
+      message.includes("Supabase database read failed") ? "Supabase database read failed; check the server key, RPC permissions, and network connection" :
+      message.includes("invalid portal database") ? "Supabase portal data is missing or invalid" : "Unexpected login error";
+    console.error("Login failed:", reason);
     return withCors(
       NextResponse.json(
         { success: false, error: "An unexpected error occurred during sign in." },
